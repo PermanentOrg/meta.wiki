@@ -1,2 +1,3 @@
-# Release Sept 21, 2020
-- Fix geocoding bug on file upload for files with geolocation information
+# Sept 21, 2020
+**Bug Fixes**
+- Fix geocoding on file upload for files with geolocation information
