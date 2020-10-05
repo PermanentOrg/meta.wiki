@@ -10,7 +10,7 @@
 - New archive manager role
 
 **Deprecation**
-- Permanently deprecate old `web-client` front-end in favor of newer `mdot` frontend
+- Permanently deprecate old `web-client` frontend in favor of newer `mdot` frontend
 - Permanently deprecate `files` from application and deployment
 
 ## Sept 21, 2020
