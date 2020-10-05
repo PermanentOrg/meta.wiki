@@ -4,7 +4,6 @@
   - share link
   - share by relationship
   - share invitation
-- New public archive main page design
 - Pledges turn into donations, e.g. charged immediately instead of when a target amount of money has been pledged
   - Inline donation flow
 - New archive manager role
