@@ -6,7 +6,6 @@
   - share invitation
 - Pledges turn into donations, e.g. charged immediately instead of when a target amount of money has been pledged
   - Inline donation flow
-- New archive manager role
 
 **Deprecation**
 - Permanently deprecate old `web-client` frontend in favor of newer `mdot` frontend
