@@ -1,3 +1,8 @@
+## Oct 8, 2020
+**New Features**
+- New public archive and public profile design
+- New grid view design
+
 ## Oct 5, 2020
 **New Features**
 - New archive sharing design and user flow
