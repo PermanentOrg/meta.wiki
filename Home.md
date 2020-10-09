@@ -1,1 +1,1 @@
-Welcome to the Permanent.org wiki! We're still getting this set up, but for now, you can find release notes [here](Releases).
+Welcome to the Permanent.org wiki! We're still getting this set up, but for now, checkout our awesome [onboarding docs](Onboarding) and [release notes](Releases)
