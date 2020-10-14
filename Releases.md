@@ -1,3 +1,7 @@
+## Oct 13, 2020
+**Bugfix**
+- Upgraded installed version of Imagemagick to 7.0.8-8 to support HEIC files
+
 ## Oct 8, 2020
 **New Features**
 - New public archive and public profile design
