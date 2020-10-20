@@ -2,6 +2,8 @@
 **Deprecation**
 - Remove code for deprecated connectors: Dropbox, Box, GDrive
 - Remove code related to Phase1 pledges
+
+**Bugfix**
 - Rename production deployment path to "prod" on S3
 
 ## Oct 13, 2020
