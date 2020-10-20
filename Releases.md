@@ -1,3 +1,9 @@
+## Oct 20, 2020
+**Deprecation**
+- Remove code for deprecated connectors: Dropbox, Box, GDrive
+- Remove code related to Phase1 pledges
+- Rename production deployment path to "prod" on S3
+
 ## Oct 13, 2020
 **Bugfix**
 - Upgraded installed version of Imagemagick to 7.0.8-8 to support HEIC files
