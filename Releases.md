@@ -1,3 +1,7 @@
+## Oct 21, 2020
+**New Feature**
+- Home page redesign
+
 ## Oct 20, 2020
 **Deprecation**
 - Remove code for deprecated connectors: Dropbox, Box, GDrive
