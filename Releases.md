@@ -1,3 +1,7 @@
+## Oct 26, 2020
+**Bug Fix**
+- Fix system monitors
+
 ## Oct 21, 2020
 **New Feature**
 - Home page redesign
