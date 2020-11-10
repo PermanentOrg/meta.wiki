@@ -1,5 +1,10 @@
+## Nov 4, 2020
+** Bugfix**
+- Replace corrupted emailconverter jar with [newer, upgraded jar](https://github.com/nickrussler/email-to-pdf-converter/releases/tag/2.5.1).
+- Previously-invited users can now sign-up without the invite code
+
 ## Oct 26, 2020
-**Bug Fix**
+**Bugfix**
 - Fix system monitors
 
 ## Oct 21, 2020
