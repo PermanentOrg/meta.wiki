@@ -1,3 +1,12 @@
+## Nov 16, 2020
+**Deprecation**
+- Remove `process-daemon` from taskrunner
+- Remove `queue-daemon` from production
+- Remove `resubmit-unprocessed-records` job from cron and taskrunner
+
+**Security**
+- Rotate and better segment all AWS access keys
+
 ## Nov 4, 2020
 **Bugfix**
 - Replace corrupted emailconverter jar with [newer, upgraded jar](https://github.com/nickrussler/email-to-pdf-converter/releases/tag/2.5.1).
