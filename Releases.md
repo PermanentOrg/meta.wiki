@@ -1,3 +1,15 @@
+## Nov 20, 2020
+
+**New Features**
+- Manager role for archive members
+- Load PDF version of all files categorized as `Document` to enable full browsing
+- Enable auto-approve feature for archives requesting access to share links
+- Improved date picker year selection
+
+**Bugfix**
+- Fix bug preventing certain PDF documents from loading embedded viewer 
+- Share access requests would be hidden in share dialog for items with no existing shares present
+
 ## Nov 16, 2020
 **Deprecation**
 - Remove `process-daemon` from taskrunner
