@@ -1,3 +1,8 @@
+## Nov 23, 2020
+
+**Bugfix**
+- Dates for files without EXIF metadata now correctly use the `last modified` file date supplied by the user's browser
+
 ## Nov 20, 2020
 
 **New Features**
