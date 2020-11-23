@@ -14,6 +14,7 @@
 **Bugfix**
 - Fix bug preventing certain PDF documents from loading embedded viewer 
 - Share access requests would be hidden in share dialog for items with no existing shares present
+- Re-add `process-daemon` to taskrunner. Turns out we need it for uploads from URLs.
 
 ## Nov 16, 2020
 **Deprecation**
