@@ -1,3 +1,11 @@
+## Dec 8, 2020
+
+**New Features**
+- Simplified design for Milestones on public profiles
+
+**Bugfix**
+- Use plain `date` strings instead of `datetime` when appropriate while editing dates on profiles 
+
 ## Nov 23, 2020
 
 **Bugfix**
