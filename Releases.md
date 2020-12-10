@@ -1,3 +1,21 @@
+## Dec 10, 2020
+
+**Security**
+- Upgraded operation system, OS packages, and PHP version
+- Upgraded PHP libraries
+- Rotate Stripe and Mandrill secret keys
+
+**Bugfix**
+- Remove check for same destination on record copy
+- Clean up routing logic
+
+**New Features**
+- Sentry error logging
+- New upload service endpoints
+
+**Deprecation**
+- Remove defunct reprocessing scripts and constants
+
 ## Dec 8, 2020
 
 **New Features**
