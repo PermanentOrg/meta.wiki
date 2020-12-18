@@ -1,3 +1,11 @@
+## Dec 16, 2020
+**Bugfix**
+- Stream remote file contents directly to disk instead of reading the whole file into memory and then writing to disk
+- Update system check to work with new network layout and new hostnames
+
+**Deprecation**
+- Remove the last of the unused Vault code
+
 ## Dec 10, 2020
 
 **Security**
