@@ -1,3 +1,7 @@
+## Feb 09, 2021
+**New Features**
+- New upload service  with the client uploading files directly to S3. 
+
 ## Dec 16, 2020
 **Bugfix**
 - Stream remote file contents directly to disk instead of reading the whole file into memory and then writing to disk
