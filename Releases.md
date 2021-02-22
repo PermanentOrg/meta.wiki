@@ -1,11 +1,11 @@
 ## Feb 22, 2021
-** New Features**
+**New Features**
 - Create new notifications for importing from FamilySearch and uploading to FamilySearch
 - Add a direct link to the FamilySearch folder on the left side menu (if the archive was created by FamilySearch import)
 - Allow tags that differ only by case
 - On download, give a file its original filename
 
-** Bugfixes**
+**Bugfixes**
 - Make link to verify email work in the email sent to users
 
 ## Feb 09, 2021
