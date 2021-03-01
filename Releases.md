@@ -2,7 +2,7 @@
 **New Features**
 - Add an internal alert for large numbers of accounts created within an hour
 
-** Bugfixes**
+**Bugfixes**
 - Replace the Internet Archive integration!  Members can now choose to publish files or folders to the Internet Archive in addition to their public Permanent gallery.
 
 ## Feb 22, 2021
