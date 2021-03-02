@@ -5,6 +5,9 @@
 **Bugfixes**
 - Replace the Internet Archive integration!  Members can now choose to publish files or folders to the Internet Archive in addition to their public Permanent gallery.
 
+**Process**
+- Unified back end repositories
+
 ## Feb 22, 2021
 **New Features**
 - Create new notifications for importing from FamilySearch and uploading to FamilySearch
