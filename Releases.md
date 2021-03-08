@@ -1,3 +1,10 @@
+## March 8, 2021
+
+
+**Bugfixes**
+- Account deletion failing issue is fixed.
+
+
 ## March 1, 2021
 **New Features**
 - Add an internal alert for large numbers of accounts created within an hour
