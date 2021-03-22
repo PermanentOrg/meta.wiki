@@ -1,3 +1,7 @@
+## March 22, 2021
+**New Features**
+- Save metadata as different tag types (e.g. type "medium" and name "film")
+
 ## March 8, 2021
 
 
