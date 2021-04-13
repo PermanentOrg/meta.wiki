@@ -1,3 +1,11 @@
+## April 13, 2021
+**Bugfixes**
+- Always return location latitude and longitude as floats, never strings
+
+**Process**
+- Remove outdated and unused device endpoints (to be replaced by the [new notification service](https://github.com/PermanentOrg/notification-service/))
+- Don't alert when a *local* disk is full
+
 ## March 22, 2021
 **New Features**
 - Save metadata as different tag types (e.g. type "medium" and name "film")
