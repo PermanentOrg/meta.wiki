@@ -1,3 +1,10 @@
+## April 26, 2021
+**Bugfixes**
+- Temporarily disable exiftool use.
+
+**New Features**
+- Register device token for notification service.
+
 ## April 13, 2021
 **Bugfixes**
 - Always return location latitude and longitude as floats, never strings
