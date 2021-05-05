@@ -1,3 +1,7 @@
+## May 4, 2021
+**New Features**
+- Add API-side code to send push notification after a new share
+
 ## April 26, 2021
 **Bugfixes**
 - Temporarily disable exiftool use.
