@@ -1,3 +1,13 @@
+## May 5, 2021
+**New Features**
+- Disable Facebook integration and link to explanatory blog post
+
+**Process**
+- Add initial linting to PHP code
+
+**Bugfixes**
+- Check for null items on the Shares page
+
 ## May 4, 2021
 **New Features**
 - Add API-side code to send push notification after a new share
