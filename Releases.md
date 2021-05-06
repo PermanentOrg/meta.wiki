@@ -1,3 +1,10 @@
+## May 6, 2021
+**Bugfixes**
+- Login from share link works correctly
+
+**Process**
+- Notifications can send to Firebase Console, but still only do so in staging
+
 ## May 5, 2021
 **New Features**
 - Disable Facebook integration and link to explanatory blog post
