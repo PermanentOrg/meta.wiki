@@ -1,3 +1,11 @@
+## May 11, 2021
+**Bugfixes**
+- Zoho integration reconnected
+- Re-enable exiftool
+
+**Process**
+- Add logging for microservices (notification and upload)
+
 ## May 6, 2021
 **Bugfixes**
 - Login from share link works correctly
