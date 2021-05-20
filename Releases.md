@@ -1,3 +1,10 @@
+## May 18, 2021
+**New Features**
+- Mobile push notification improvements: send notification on request access to a share link, add names to notifications, and send a notification for accepting an invitation to an archive
+
+**Process**
+- Add the mutable content header for mobile push notifications so iOS can compose a notification from data before displaying it to the user
+
 ## May 11, 2021
 **Bugfixes**
 - Zoho integration reconnected
