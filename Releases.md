@@ -1,3 +1,16 @@
+## May 20, 2021
+**New Features**
+- Show thumbnails for the folders on public gallery pages.
+
+**Mobile app support**
+- Add more information to the push notification sent on request access to a share link
+- Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) ([infrastructure#56](https://github.com/PermanentOrg/infrastructure/pull/56))
+- Send notifications as both Android and iOS expect ([notification-service#35](https://github.com/PermanentOrg/notification-service/pull/35))
+- Add a notification for "share invitation acceptance"
+
+**Process**
+- Remove in-house error logging, and exclusively use Sentry
+
 ## May 18, 2021
 **New Features**
 - Mobile push notification improvements: send notification on request access to a share link, add names to notifications, and send a notification for accepting an invitation to an archive
