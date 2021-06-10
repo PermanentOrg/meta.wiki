@@ -1,3 +1,21 @@
+## June 10, 2021
+**New Features**
+- Allow move to Public and top of My Files
+- Pass invitation codes in URL params
+- Improved communication with [node-sdk](https://github.com/PermanentOrg/node-sdk/); get archive from session
+
+**Mobile app support**
+- Delete device tokens
+- Add notification for share invitation acceptance
+
+**Bugfixes**
+- Allow different archives to be open in different browser tabs
+
+**Process**
+- Remove in-house error logging, and exclusively use Sentry
+- Remove unused code
+- Dependency upgrades
+
 ## May 20, 2021
 **New Features**
 - Show thumbnails for the folders on public gallery pages.
@@ -7,9 +25,6 @@
 - Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) ([infrastructure#56](https://github.com/PermanentOrg/infrastructure/pull/56))
 - Send notifications as both Android and iOS expect ([notification-service#35](https://github.com/PermanentOrg/notification-service/pull/35))
 - Add a notification for "share invitation acceptance"
-
-**Process**
-- Remove in-house error logging, and exclusively use Sentry
 
 ## May 18, 2021
 **New Features**
