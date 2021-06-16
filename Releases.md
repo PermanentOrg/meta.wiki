@@ -1,3 +1,8 @@
+## June 15, 2021
+**Mobile app support**
+- Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) in production ([infrastructure#57](https://github.com/PermanentOrg/infrastructure/pull/57))
+- Add credentials for the production notification-service to send push notifications via Firebase
+
 ## June 10, 2021
 **New Features**
 - Allow move to Public and top of My Files
@@ -22,7 +27,7 @@
 
 **Mobile app support**
 - Add more information to the push notification sent on request access to a share link
-- Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) ([infrastructure#56](https://github.com/PermanentOrg/infrastructure/pull/56))
+- Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) in staging ([infrastructure#56](https://github.com/PermanentOrg/infrastructure/pull/56))
 - Send notifications as both Android and iOS expect ([notification-service#35](https://github.com/PermanentOrg/notification-service/pull/35))
 - Add a notification for "share invitation acceptance"
 
