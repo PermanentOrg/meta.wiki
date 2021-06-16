@@ -1,3 +1,11 @@
+## June 16, 2021
+**Mobile app support**
+- Notification service is turned on in prod
+
+**Bugfixes**
+- Update command for running phplint
+- Remove getByArchiveNbr from the front end completely
+
 ## June 15, 2021
 **Mobile app support**
 - Add a file to support [universal links on iOS](https://developer.apple.com/library/archive/documentation/General/Conceptual/AppSearch/UniversalLinks.html) in production ([infrastructure#57](https://github.com/PermanentOrg/infrastructure/pull/57))
