@@ -1,3 +1,14 @@
+## July 7, 2021
+**Bugfixes**
+- Clarify help text on account deletion dialog
+- Clarify help text on [FamilySearch integration](https://desk.zoho.com/portal/permanent/en/kb/articles/import-persons-memories-familysearch)
+- Improve handling of invalid invitation codes during account signup
+
+**Process**
+- Supporting work on improving tags
+- Add additional linting to PHP code
+- Remove some unused code
+
 ## June 16, 2021
 **Mobile app support**
 - Notification service is turned on in prod
