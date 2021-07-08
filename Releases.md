@@ -1,3 +1,7 @@
+## July 8, 2021
+**New Features**
+- Add download button to public gallery items
+
 ## July 7, 2021
 **Bugfixes**
 - Clarify help text on account deletion dialog
