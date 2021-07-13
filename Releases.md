@@ -1,3 +1,9 @@
+## July 13, 2021
+**Process**
+- Backend migration
+- Removed Notification feature flag.
+- Always include upload filename in getLeanItems
+
 ## July 8, 2021
 **New Features**
 - Add download button to public gallery items
