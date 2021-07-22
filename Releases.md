@@ -1,3 +1,9 @@
+## July 22, 2021
+**Bugfixes**
+- Remove a handful of duplicate applied tags, and prevent future duplications
+- Copying a folder or a record that has tags applied will now apply tags to the newly created copy
+- Clean up the Internet Archive section of the publish dialog box, and [document the process of publishing to the Internet Archive](https://desk.zoho.com/portal/permanent/en/kb/articles/publishing-to-the-internet-archive)
+
 ## July 15, 2021
 **Process**
 - Rotate Stripe API keys
