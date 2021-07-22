@@ -1,3 +1,8 @@
+## July 15, 2021
+**Process**
+- Rotate Stripe API keys
+- Deploy security updates to donations-firebase application
+
 ## July 13, 2021
 **Process**
 - Backend migration
