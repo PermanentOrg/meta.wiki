@@ -1,3 +1,11 @@
+## July 29, 2021
+**Bugfixes**
+- Fix the "Get Link" button on records that are inside a folder in the public workspace.
+
+**Process**
+- Remove unused dependency in back end.
+- Add New Relic browser agent to front end.
+
 ## July 22, 2021
 **Bugfixes**
 - Remove a handful of duplicate applied tags, and prevent future duplications
