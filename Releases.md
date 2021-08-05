@@ -1,3 +1,11 @@
+## August 5, 2021
+**Process**
+- Deploy security updates to donations-firebase application
+- Supporting work on account/archive separation
+
+**Bugfixes**
+- Use the more-common "sync" spelling, rather than "synch"
+
 ## July 29, 2021
 **Bugfixes**
 - Fix the "Get Link" button on records that are inside a folder in the public workspace.
