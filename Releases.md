@@ -1,3 +1,12 @@
+## August 12, 2021
+**New Features**
+- Add endpoint for editing tags.
+- Add Zoho widget to the web app.
+- Folder thumbnails are now cached after they are first loaded in web app.
+
+**Process**
+- Update endpoint for fetching tags owned by an archive.
+
 ## August 5, 2021
 **Process**
 - Deploy security updates to donations-firebase application
