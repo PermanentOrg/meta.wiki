@@ -1,3 +1,9 @@
+## August 17, 2021
+**Process**
+- Improve error reporting around claiming storage.
+- [Add New Relic PHP agent to the back end](https://github.com/PermanentOrg/infrastructure/pull/59).
+- Fix source code formatting in back end.
+
 ## August 12, 2021
 **New Features**
 - Add endpoint for editing tags.
