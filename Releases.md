@@ -1,3 +1,8 @@
+## August 25, 2021
+**Process**
+- API key is no longer part of our API requests.
+- Updates CSS for various components.
+
 ## August 17, 2021
 **Process**
 - Improve error reporting around claiming storage.
