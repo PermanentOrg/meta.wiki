@@ -1,3 +1,9 @@
+## September 8, 2021
+**Process**
+- Sentry reports.
+- Bump path-parse from 1.0.6 to 1.0.7.
+- Endpoint tag/delete renamed to tag/deleteTagLink.
+
 ## August 25, 2021
 **Process**
 - API key is no longer part of our API requests.
