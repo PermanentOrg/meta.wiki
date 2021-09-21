@@ -1,3 +1,13 @@
+## September 21, 2021
+**Process**
+- Upgrade composer version.
+- Clean up unused back end session code.
+- Ignore sessionId value on API responses.
+- Add additional data to share notifications.
+
+**Bugfixes**
+- Hide files when they are moved out of the current folder.
+
 ## September 8, 2021
 **Process**
 - Sentry reports.
