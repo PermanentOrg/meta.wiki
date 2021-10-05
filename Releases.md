@@ -1,3 +1,18 @@
+## October 5, 2021
+**Process**
+- Remove unused database table columns.
+- Back end now stops sending Session ID in responses.
+- Remove unusued fields from AccountVO in web-app.
+- Adjust universal links file for iOS to support web credentials and narrow scope of app.
+
+**New Features**
+- Add endpoint for deleting tags.
+
+**Bugfixes**
+- Properly show files that have just been copied into the currently open folder.
+- Fix issue with setting end dates on certain files.
+- Properly show the UI is loading when trying to navigate to a folder that hasn't loaded properly yet.
+
 ## September 21, 2021
 **Process**
 - Upgrade composer version.
