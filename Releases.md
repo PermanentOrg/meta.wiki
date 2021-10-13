@@ -1,3 +1,14 @@
+## October 13, 2021
+**Process**
+- Refactor to prepare for OAuth.
+- Remove empty sessionId from request and response.
+- Bump tmpl from 1.0.4 to 1.0.5.
+- Gmaps api key rotation.
+
+**New Features**
+- Fullscreen metadata editor.
+- Onboarding page
+
 ## October 5, 2021
 **Process**
 - Remove unused database table columns.
