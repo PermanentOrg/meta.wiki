@@ -1,3 +1,15 @@
+## October 20, 2021
+**Process**
+- Run database migrations on deploy.
+- Run migration on CI.
+- Functional test runs on deployment.
+- Upgrade ubuntu images used for image builds and code deploys.
+- Google API Key rotation in backend.
+- Remove needless cacert.pem.
+
+**Bugfixes**
+- Work around missing nodejs bug.
+
 ## October 13, 2021
 **Process**
 - Refactor to prepare for OAuth.
