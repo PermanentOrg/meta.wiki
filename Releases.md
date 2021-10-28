@@ -1,3 +1,13 @@
+## October 28, 2021
+**Process**
+- Upgrade project requirements
+- Firebase hosting setup
+- Remove wordpress
+
+**Bugfixes**
+- User shouldn't be allowed to share to self.
+- Remove unused /api/auth/signup endpoint
+
 ## October 20, 2021
 **Process**
 - Run database migrations on deploy.
