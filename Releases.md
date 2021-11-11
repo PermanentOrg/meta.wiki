@@ -1,3 +1,17 @@
+# 2021
+
+## November 11, 2021
+**Process**
+- Dependency upgrades on web-app.
+- Install Jest as dependency of web-app.
+- Add client code for calling new tag endpoints in web-app.
+- Disable Angular CLI Analytics.
+
+**Bugfixes**
+- Generate the proper link when using the "Publish" functionality.
+- Allow user to share to an archive that they are a member of
+- Filtering of e-mails moved to query.
+
 ## October 28, 2021
 **Process**
 - Upgrade project requirements
@@ -256,6 +270,8 @@
 ## Feb 09, 2021
 **New Features**
 - New upload service  with the client uploading files directly to S3. 
+
+# 2020
 
 ## Dec 16, 2020
 **Bugfix**
