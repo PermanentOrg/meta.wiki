@@ -1,5 +1,12 @@
 # 2021
 
+## November 17, 2021
+**Process**
+- Dependency upgrades on web-app:
+  - [ssri](https://github.com/PermanentOrg/web-app/pull/73)
+  - [handlebars](https://github.com/PermanentOrg/web-app/pull/74)
+- Start using FusionAuth in dev; coming soon in production
+
 ## November 11, 2021
 **Process**
 - Dependency upgrades on web-app.
