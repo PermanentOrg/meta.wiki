@@ -1,5 +1,9 @@
 # 2021
 
+## November 18, 2021
+**Process**
+- Use [FusionAuth](https://fusionauth.io) in production! This is the first step towards enabling several important use cases, including better partner integrations and more secure authentication options.
+
 ## November 17, 2021
 **Process**
 - Dependency upgrades on web-app:
