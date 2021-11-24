@@ -1,5 +1,10 @@
 # 2021
 
+## November 23, 2021
+**Process**
+- Allow authentication via OAuth 2.0 tokens
+- Correctly set content-type in S3 for large files
+
 ## November 18, 2021
 **Process**
 - Use [FusionAuth](https://fusionauth.io) in production! This is the first step towards enabling several important use cases, including better partner integrations and more secure authentication options.
