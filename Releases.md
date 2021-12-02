@@ -1,5 +1,12 @@
 # 2021
 
+## December 2, 2021
+**Process**
+- Upgrade [hosted-git-info](https://github.com/PermanentOrg/web-app/pull/75) on web-app.
+- Remove user e-mail address from Sentry logging.
+- Use [FontAwesome](https://github.com/FortAwesome/Font-Awesome) for displaying the default thumbnail for ZIP files in the web-app.
+- Migrated back end repository from Bitbucket to Github.
+
 ## November 23, 2021
 **Process**
 - Allow authentication via OAuth 2.0 tokens
