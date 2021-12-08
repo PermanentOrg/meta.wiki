@@ -2,12 +2,12 @@
 
 ## December 8, 2021
 **Process**
-- Add shared secret for Etherpad plugin in prod 
-- Generate CSRF in the token flow 
-- Add database migration to create downloadFileName field in the record table 
-- Document updated verification code settings 
-- Configure new relic about transaction
-- Add pub ssh key for fenn-cs
+- Add shared secret for Etherpad plugin in prod. 
+- Generate CSRF in the token flow. 
+- Add database migration to create downloadFileName field in the record table. 
+- Document updated verification code settings. 
+- Configure new relic about transaction.
+- Add pub ssh key for fenn-cs.
 
 ## December 2, 2021
 **Process**
