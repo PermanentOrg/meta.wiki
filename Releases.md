@@ -1,5 +1,12 @@
 # 2021
 
+## December 9, 2021
+**Bugfixes**
+- Fix MFA login for members with capital letters in their email address
+
+**Process**
+- [Upgrade aws-sdk](https://github.com/PermanentOrg/upload-service/pull/43)
+
 ## December 8, 2021
 **Process**
 - Add shared secret for Etherpad plugin in prod. 
