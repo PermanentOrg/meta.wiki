@@ -1,5 +1,16 @@
 # 2021
 
+## December 16, 2021
+**Bugfixes**
+- Update verification message to say that the code may be sent to email or phone
+
+**Process**
+- Fix web-app unit tests and whitespace
+- Remove deprecated taskrunner tasks
+- Improve linting on backend and node-sdk
+- Move per-minute cronjobs to a new file
+- Redirect root to /app for local development environments
+
 ## December 9, 2021
 **Bugfixes**
 - Fix MFA login for members with capital letters in their email address
