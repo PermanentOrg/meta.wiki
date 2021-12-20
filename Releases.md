@@ -1,5 +1,9 @@
 # 2021
 
+## December 20, 2021
+**Infrastructure**
+- Added an additional task-runner to the production deployment, and the ability to spin up more in the future.
+
 ## December 16, 2021
 **Bugfixes**
 - Update verification message to say that the code may be sent to email or phone
