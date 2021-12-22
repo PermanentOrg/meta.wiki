@@ -1,5 +1,14 @@
 # 2021
 
+## December 22, 2021
+**Bugfixes**
+- Show pointer cursor on all options in top right menu in web-app.
+- Allow an empty archive profile to be set to private.
+
+**Process**
+- Rotate Etherpad token.
+- Clean up some comments in back-end codebase.
+
 ## December 20, 2021
 **Infrastructure**
 - Added an additional task-runner to the production deployment, and the ability to spin up more in the future.
