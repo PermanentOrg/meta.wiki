@@ -1,3 +1,10 @@
+# 2022
+
+## January 12, 2022
+**Bugfixes**
+- Fix wording on unshare modal
+- Make newlines display properly on archive description
+
 # 2021
 
 ## December 22, 2021
