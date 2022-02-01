@@ -1,5 +1,10 @@
 # 2022
 
+## February 1, 2022
+**New Features**
+- Tags are now local to an archive
+- Tags are editable and deletable
+
 ## January 12, 2022
 **Bugfixes**
 - Fix wording on unshare modal
