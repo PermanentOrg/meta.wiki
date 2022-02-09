@@ -1,5 +1,16 @@
 # 2022
 
+## February 9, 2022
+**New Features**
+- Managers can manage tags but curators cannot
+
+**Bugfixes**
+- Curators can no longer invite members to archives
+- Check access to file before allowing a user to set it as their profile banner
+
+**Process**   
+- Web-app dependency updates
+
 ## February 1, 2022
 **New Features**
 - Tags are now local to an archive
