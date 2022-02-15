@@ -1,5 +1,14 @@
 # 2022
 
+## February 15, 2022
+**Bugfixes**
+- Change default error text
+
+**Process**
+- Remove some unused code for global tags
+- Remove unused "nonowner" role on front and back end
+- Fix docs for getShares endpoint
+
 ## February 9, 2022
 **New Features**
 - Managers can manage tags but curators cannot
