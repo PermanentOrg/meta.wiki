@@ -1,5 +1,14 @@
 # 2022
 
+## February 17, 2022
+**New Features**
+- Add column to store whether a user went through the old or new onboarding flow
+- Add server changes for the new onboarding flow
+
+**Process**
+- Mark some endpoints deprecated
+- Remove unused table
+
 ## February 15, 2022
 **Bugfixes**
 - Change default error text
