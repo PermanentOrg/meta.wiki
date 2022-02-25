@@ -1,5 +1,15 @@
 # 2022
 
+## February 24, 2022
+**New Features**
+- Prepare front-end changes for the new onboarding flow, but do not enable it yet: [part 1](https://github.com/PermanentOrg/web-app/pull/96), [part 2](https://github.com/PermanentOrg/web-app/pull/98), [part 3](https://github.com/PermanentOrg/web-app/pull/99)
+- Support [GEDCOM](https://gedcom.io/) files
+
+**Process**
+- Remove some unused API endpoints
+- Include more request context in Sentry errors
+- Add additional linting to PHP code
+
 ## February 17, 2022
 **New Features**
 - Add column to store whether a user went through the old or new onboarding flow
