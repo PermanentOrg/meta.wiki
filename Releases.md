@@ -1,5 +1,9 @@
 # 2022
 
+## March 1, 2022
+**New Features**
+- Enable A/B testing for the new onboarding flow.
+
 ## February 24, 2022
 **New Features**
 - Prepare front-end changes for the new onboarding flow, but do not enable it yet: [part 1](https://github.com/PermanentOrg/web-app/pull/96), [part 2](https://github.com/PermanentOrg/web-app/pull/98), [part 3](https://github.com/PermanentOrg/web-app/pull/99)
