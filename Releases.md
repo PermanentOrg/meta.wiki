@@ -1,5 +1,9 @@
 # 2022
 
+## March 2, 2022
+**Bugfixes**
+- [Fix verify email & phone number](https://github.com/PermanentOrg/web-app/pull/103)
+
 ## March 1, 2022
 **New Features**
 - Enable A/B testing for the new onboarding flow.
