@@ -1,5 +1,14 @@
 # 2022
 
+## March 9, 2022
+**Bugfixes**
+- Dynamic dates on cards used for unit test and code pointing to correct the Stripe exception(https://github.com/PermanentOrg/back-end/pull/36)
+- Web-app dependabots(https://github.com/PermanentOrg/web-app/pull/95,https://github.com/PermanentOrg/web-app/pull/93,https://github.com/PermanentOrg/web-app/pull/88, https://github.com/PermanentOrg/web-app/pull/87)
+
+**Process**
+- Added downloadName field on record & folder tables(https://github.com/PermanentOrg/back-end/pull/37)
+- Added the downloadName prop to the concerned VOs with their getters and setters(https://github.com/PermanentOrg/back-end/pull/38)
+
 ## March 2, 2022
 **Bugfixes**
 - [Fix verify email & phone number](https://github.com/PermanentOrg/web-app/pull/103)
