@@ -1,5 +1,9 @@
 # 2022
 
+## March 10, 2022
+**Process**
+- Point to database cluster instead of separate read/write hosts
+
 ## March 9, 2022
 **Bugfixes**
 - Dynamic dates on cards used for unit test and code pointing to correct the Stripe exception(https://github.com/PermanentOrg/back-end/pull/36)
