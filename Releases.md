@@ -5,7 +5,7 @@
 - Point to database cluster instead of separate read/write hosts
 
 **Bugfixes**
-- Metadata tags added with key-value pair
+- Metadata tags enhanced to accommodate the new manage tag feature
 
 ## March 9, 2022
 **Bugfixes**
