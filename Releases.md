@@ -1,5 +1,14 @@
 # 2022
 
+## March 16, 2022
+**Process**
+- Update MySQL public key
+- Add extension helpers for dedupe work
+- Update Mailchimp key
+
+**Bugfixes**
+- Wording change on share links
+
 ## March 10, 2022
 **Process**
 - Point to database cluster instead of separate read/write hosts
@@ -9,8 +18,8 @@
 
 ## March 9, 2022
 **Bugfixes**
-- Dynamic dates on cards used for unit test and code pointing to correct the Stripe exception(https://github.com/PermanentOrg/back-end/pull/36)
-- Web-app dependabots(https://github.com/PermanentOrg/web-app/pull/95,https://github.com/PermanentOrg/web-app/pull/93,https://github.com/PermanentOrg/web-app/pull/88, https://github.com/PermanentOrg/web-app/pull/87)
+- Dynamic dates on cards used for unit test and code pointing to correct the Stripe exception
+- Web-app dependabots
 
 **Process**
 - Added downloadName field on record & folder tables(https://github.com/PermanentOrg/back-end/pull/37)
