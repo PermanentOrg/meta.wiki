@@ -1,5 +1,10 @@
 # 2022
 
+## March 22, 2022
+**Process**
+- Remove unused code.
+- Change default settings for share links.
+
 ## March 16, 2022
 **Process**
 - Update MySQL public key
