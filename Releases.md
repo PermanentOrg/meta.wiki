@@ -1,5 +1,10 @@
 # 2022
 
+## March 31, 2022
+**Process**
+- Remove unused code
+- Remove CSRF restrictions for OAuth flow
+
 ## March 22, 2022
 **Process**
 - Remove unused code.
