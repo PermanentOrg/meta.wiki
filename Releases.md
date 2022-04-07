@@ -1,5 +1,18 @@
 # 2022
 
+## April 7, 2022
+**Process**
+- Remove unused "minor" functionality
+- Remove additional unused code
+- Use `include` instead of `require` in PHP autoloader
+- Use [Illuminate/Http/Request](https://laravel.com/api/5.8/Illuminate/Http/Request.html) for request processing
+- Switch new onboarding flow chance to 100%
+
+**Bugfixes**
+- Fix back end unit tests
+- Update PDF content-type script to ignore error status
+- Fix sentry-cli actions in web-app
+
 ## March 31, 2022
 **Process**
 - Remove unused code
