@@ -1,5 +1,14 @@
 # 2022
 
+## April 13, 2022
+**Process**
+- Remove unused code: token verification, dependencies, CURL helpers
+- Use exit instead of die everywhere
+- Use request in route handlers
+
+**New Features**
+- Change language on share links when autoapprove is on to say "Accept Share" instead of "Request Access"
+
 ## April 7, 2022
 **Process**
 - Remove unused "minor" functionality
