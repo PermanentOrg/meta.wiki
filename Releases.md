@@ -1,5 +1,21 @@
 # 2022
 
+## April 28, 2022
+**Process**
+- Remove unused code: Unused activity methods, account methods, old MFA code, archive endpoints, FusionAuth feature flag, archive methods, record endpoints, record methods, batch constants
+- Deprecate unused endpoints for: archive, folder, archive_nbr controller
+- PHP Linting Fixes: Forbid PHP closing tag, Upgrade PHP-CS-Fixer
+- Remove parameters to getAllArchives
+- Add path to deeplink to public files on mobile
+- Upgrade Sentry to 3.4.0
+- Install PostgreSQL driver
+- Upgrade from Angular 10 to Angular 11
+
+**Bugfixes**
+- Fix publish URLs with invalid dates
+- Show permissions error before adding members to archive
+- Fix overlap between upload progress modal and zoho widget
+
 ## April 13, 2022
 **Process**
 - Remove unused code: token verification, dependencies, CURL helpers
