@@ -1,5 +1,14 @@
 # 2022
 
+## May 3, 2022
+**Process**
+- Code removal : record methods, various unused code, unused data_size constants, unused search, /search/record endpoint
+- Use colon after switch case labels
+- Deprecate unused search endpoints
+
+**Bugfixes**
+- Fix insecure search
+
 ## April 28, 2022
 **Process**
 - Remove unused code: Unused activity methods, account methods, old MFA code, archive endpoints, FusionAuth feature flag, archive methods, record endpoints, record methods, batch constants
