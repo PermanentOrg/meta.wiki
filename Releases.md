@@ -1,5 +1,13 @@
 # 2022
 
+## May 5, 2022
+**Process**
+- Code removal: unused timeline endpoint
+
+**Bugfixes**
+- Fix insecure shared folder move
+- Remove unnecessary access check to enable new onboarding on mobile
+
 ## May 3, 2022
 **Process**
 - Code removal : record methods, various unused code, unused data_size constants, unused search, /search/record endpoint
