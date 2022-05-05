@@ -2,6 +2,14 @@
 
 ## May 5, 2022
 **Process**
+- Code removal: record methods, unused method SortFolderVO.
+
+**Bugfixes**
+- Fixing insecurity in record delete.
+- Stop adding people to all-user list.
+
+## May 5, 2022
+**Process**
 - Code removal: unused timeline endpoint
 
 **Bugfixes**
