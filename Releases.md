@@ -1,5 +1,18 @@
 # 2022
 
+## May 18, 2022
+**Process**
+- Code removal: unused methods from BaseDAO, PDF content-type script, captcha message, captcha code, stream thumbnail API, unused arguments to BaseDAO methods, unused methods in MysqlDB, unused, misnamed loadpreference script, unused archive search endpoint, unused profile code, DAO host override constructor argument, unused method BaseDB::NoSingleton, unused arguments from SelectVOsBySql, unused task throttle methods, unused connector methods, daily Facebook task, unused Facebook controller, facebook bulk import, daily Facebook retrieve task
+- Linting updates: Use lowercase for PHP language constants,install PHP linting tooling, forbid whitespace around object operators
+- Fix ApiException namespace
+- Reformat calls to SelectVOsBySql
+- Refactor access queries to use Exec
+- Unmark /api/archive/getbyarchiveid as deprecated
+- Add Liam's SSH Key
+
+**Bugfixes**
+- Fix session cookie authentication
+
 ## May 5, 2022
 **Process**
 - Code removal: record methods, unused method SortFolderVO.
