@@ -1,4 +1,17 @@
 # 2022
+## May 25, 2022
+**Process**
+- Code removal: Donor level, Unnecessary count implementation, unused share methods, unused notification methods, MySQL socket connection option, folder hard delete method. 
+- Refactor GetMinMaxDTForFolder to use FetchResult.
+- Refactor tag link,share deletion, record, folder link deletion, directive deletion, directive deletion,  folder size deletion, uberDeleteEverything to use Exec.
+- Reformat core database files
+- Wait for MySQL to start before running tests.
+- Show warning in app about scheduled downtime.
+- Split linters into parallel jobs and add Prettier.
+- Forbid spaces around offset braces. 
+
+**Bugfixes**
+- Check archivelist is empty before running account Engagement task
 
 ## May 18, 2022
 **Process**
