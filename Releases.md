@@ -1,4 +1,23 @@
 # 2022
+
+## May 31, 2022
+**Process**
+- Deprecate billing endpoints
+- Upgrade Sentry to v3.5.0
+- Allow uploading PHP packages to S3 manually
+- Narrow type of argument to SelectVO methods
+- Add bcmath for better money calculation
+- Mark internal MysqlDB methods as private
+- Include more detail in Sentry environment name
+- Do not call execute before GetVO/GetVOs
+- Install Prettier
+- Code Removal: Remove unused GLYPHICONS font, Remove unused argument to MysqlDB::GetVOs, Remove needless broken Facebook lookup on delete, Remove never-used method BaseVO::FillRawByArray, Remove unused endpoint /api/folder/getfoldersizes, Remove unused endpoint /api/archive_nbr/delete
+
+**New Features**
+- Improvements to Left Side Menu
+- Public download toggle (backend component)
+- Mobile donations (backend component)
+
 ## May 25, 2022
 **Process**
 - Code removal: Donor level, Unnecessary count implementation, unused share methods, unused notification methods, MySQL socket connection option, folder hard delete method. 
