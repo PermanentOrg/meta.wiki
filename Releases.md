@@ -5,7 +5,7 @@
 - Remove old payment endpoints (backend) and the code that used to call them (webapp)
 - Start removing the old Directives code
 - Add a node version for `prettier`
-- Drop tables we used to use for integrations with box and google drive
+- Drop now-unused tables for removed third-party integrations
 - Remove database transactions from account space updates
 - Linting: enforce no-unused-imports rule
 
