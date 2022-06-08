@@ -1,5 +1,14 @@
 # 2022
 
+## June 8, 2022
+**Process**
+- Remove old payment endpoints (backend) and the code that used to call them (webapp)
+- Start removing the old Directives code
+- Add a node version for `prettier`
+- Drop tables we used to use for integrations with box and google drive
+- Remove database transactions from account space updates
+- Linting: enforce no-unused-imports rule
+
 ## May 31, 2022
 **Process**
 - Deprecate billing endpoints
