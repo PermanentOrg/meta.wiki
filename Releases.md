@@ -1,5 +1,22 @@
 # 2022
 
+## June 15, 2022
+**Process**
+- Add downloadNameOk field to folder & record tables
+- Format and simplify folder sorting SQL
+- Support parameters to archive root queries
+- Stop using database name in queries
+- Activate and enforce binary_operator_spaces linting rule
+- Activate and enforce array_syntax linting rule
+- Remove CleanupBadUploads task
+- Remove the old directives code
+- Remove references to directives
+- Deactivate cleanup-bad-uploads cron job
+
+**Bugfixes**
+- Curators should not be able to move or copy to public folder
+
+
 ## June 8, 2022
 **Process**
 - Remove old payment endpoints (backend) and the code that used to call them (webapp)
