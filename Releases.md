@@ -1,5 +1,12 @@
 # 2022
 
+## June 22, 2022
+**Process**
+- Add downloadNameOk property to Folders and Records
+- Upgrade Prettier
+- Modify linting rules
+- Build and use local Docker image in CI
+
 ## June 15, 2022
 **Process**
 - Add downloadNameOk field to folder & record tables
