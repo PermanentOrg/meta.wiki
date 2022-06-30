@@ -1,5 +1,11 @@
 # 2022
 
+## June 30, 2022
+**Process:**
+- Update linter to enforce spaces before a cast
+- Replace mysqli with PDO
+- Dependency updates on upload-service
+
 ## June 22, 2022
 **Process**
 - Add downloadNameOk property to Folders and Records
