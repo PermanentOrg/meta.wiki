@@ -1,5 +1,15 @@
 # 2022
 
+## July 7, 2022
+**Process:**
+- Refactor DB credentials to allow separate credentials in each environment
+- Activate linting rule to enforce whitespace between method definitions
+- Update getRoot endpoint to support v2 request/responses
+
+**Bugfixes:**
+- Fix bug that prevented users from importing up to a full 8 generations of family from FamilySearch
+- Redeploy mysqli -> PDO switchover, with fix for the bug that caused ints to become strings in certain API responses
+
 ## June 30, 2022
 **Process:**
 - Update linter to enforce spaces before a cast
