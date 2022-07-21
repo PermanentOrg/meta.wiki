@@ -8,7 +8,7 @@
 - Drop unused index on `text_data.valueText`
 
 **Bugfixes:**
-- Correctly set db floats to floats in the code (this is a fix needed by the mobile team)
+- Correctly set db floats to floats in the code
 
 **New Features:**
 - Add `downloadName` when a file is uploaded or displayName is changed
