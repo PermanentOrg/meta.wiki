@@ -1,5 +1,18 @@
 # 2022
 
+## July 21, 2022
+**Process:**
+- Add support for json_encode
+- New linting rules: class_definition, concat_space, include, increment_style
+- Dependency updates for upload-service and notification-service
+- Drop unused index on `text_data.valueText`
+
+**Bugfixes:**
+- Correctly set db floats to floats in the code (this is a fix needed by the mobile team)
+
+**New Features:**
+- Add `downloadName` when a file is uploaded or displayName is changed
+
 ## July 7, 2022
 **Process:**
 - Refactor DB credentials to allow separate credentials in each environment
