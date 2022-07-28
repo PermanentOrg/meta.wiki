@@ -1,5 +1,12 @@
 # 2022
 
+## July 28, 2022
+**Process:**
+- Activate and enforce indentation_type linting rule
+- Update how database connection configuration is stored
+- Use [currently maintained fork of vis-timeline](https://github.com/PermanentOrg/vis-timeline)
+- Upgrade to Angular 12
+
 ## July 21, 2022
 **Process:**
 - Add support for json_encode
