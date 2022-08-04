@@ -1,5 +1,12 @@
 # 2022
 
+## August 4, 2022
+**Process:**
+- Update `web-app` to stop using deprecated syntax for division
+
+**Bugfixes:**
+- Fix handling of default archive for accounts opened via invitation
+
 ## July 28, 2022
 **Process:**
 - Activate and enforce indentation_type linting rule
