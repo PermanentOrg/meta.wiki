@@ -1,5 +1,14 @@
 # 2022
 
+## August 11, 2022
+**Process:**
+- Add migration script to vcs
+- Remove unused "recent share activity" endpoint
+
+**Bugfixes:**
+- Fix broken share preview
+- Show less information in errors
+
 ## August 4, 2022
 **Process:**
 - Update `web-app` to stop using deprecated syntax for division
