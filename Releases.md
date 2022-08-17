@@ -1,5 +1,21 @@
 # 2022
 
+## August 17, 2022
+**Process:**
+* Add new `/gallery` path to web-app
+* Add support for v2 requests to get records
+* Activate and enforce two new PHP linting rules: `lowercase_keywords` and `method_argument_space`
+* Update getWithChildren to v2
+
+**Bugfixes:**
+* Remove the worst back-end unit test side effects
+* Treat all soffice error codes as errors (not just 1)
+* Public Gallery Landing page bugs: Fix environment detection and specific archiveNbr
+
+
+**New Features:**
+* Add initial static Public Gallery Landing page
+
 ## August 11, 2022
 **Process:**
 - Add migration script to vcs
