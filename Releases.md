@@ -1,5 +1,16 @@
 # 2022
 
+## August 23, 2022
+**Process:**
+* Activate and enforce three new PHP linting rules: `native_function_casing`, `native_function_type_declaration_casing`, and `new_with_braces`
+* Delete unused frontend components
+* Add SQL linting
+* Fix broken tags tests in `web-app` and broken account deletion tests in `back-end`
+
+**New Features**
+* Recalculate downloadName when folders or records move to avoid duplicate download paths
+* Update DB interactions to be compatible with both MySQL and PostgreSQL (in preparation for migration to PostgreSQL)
+
 ## August 17, 2022
 **Process:**
 * Add new `/gallery` path to web-app
