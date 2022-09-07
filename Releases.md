@@ -1,5 +1,17 @@
 # 2022
 
+## September 7, 2022
+**Process:**
+* Run a local instance of the app on either Postgres or MySQL
+* Run tests in CI on PostgreSQL and MySQL
+* Address bugs found during testing on PostgreSQL: syntax, remove getColumnMeta calls, change getter/setter format for the FS connection, order query responses
+* Linting: forbid empty comments, no leading import slash
+* Stop running migrations on dev and staging in preparation to move to PostgreSQL
+* Upgrade to Angular 13
+
+**New Features:**
+* Notify people that they can download our app when they're using a mobile web browser on either Android or iOS
+
 ## August 23, 2022
 **Process:**
 * Activate and enforce three new PHP linting rules: `native_function_casing`, `native_function_type_declaration_casing`, and `new_with_braces`
@@ -7,7 +19,7 @@
 * Add SQL linting
 * Fix broken tags tests in `web-app` and broken account deletion tests in `back-end`
 
-**New Features**
+**New Features:**
 * Recalculate downloadName when folders or records move to avoid duplicate download paths
 * Update DB interactions to be compatible with both MySQL and PostgreSQL (in preparation for migration to PostgreSQL)
 
