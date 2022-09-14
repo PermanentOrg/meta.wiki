@@ -1,5 +1,11 @@
 # 2022
 
+## September 14, 2022
+**Process:**
+* Linting: no singleline whitespace before semicolons, no multiline whitespace around double arrow
+* Remove deprecated endpoints
+* Dependency updates for web-app
+
 ## September 7, 2022
 **Process:**
 * Run a local instance of the app on either Postgres or MySQL
