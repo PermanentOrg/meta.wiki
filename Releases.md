@@ -1,5 +1,17 @@
 # 2022
 
+## September 21, 2022
+**Process**
+* Activate and enforce a PHP linting rule to forbid redundant PHP doc tags
+* Update `jose` from 2.0.5 to 2.0.6 in `notification-service`
+
+**Bugfixes**
+* Fix login page so it correctly autofills emails when "Remember Me" checkbox has been clicked
+* Fix upload logic to allow users whose accounts are out of storage to still upload to nonprofit archives
+
+**New features**
+* Replace banner instructing users who are not logged in on the share preview page how to proceed with new modal
+
 ## September 14, 2022
 **Process:**
 * Linting: no singleline whitespace before semicolons, no multiline whitespace around double arrow
