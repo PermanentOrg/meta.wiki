@@ -1,5 +1,21 @@
 # 2022
 
+## October 6, 2022
+**Process**
+* Rename /myfiles url to /private
+* Optimize folder opening endpoints
+* Allow 3 attempts at entering the MFA code
+* Linting and code readability: improve RecordDAO class, remove unnecessary parentheses
+* Extend private thumbnail CDN life to 6 months
+* Deprecate unused notify endpoint
+* Handle illegal characters in `downloadName` for SFTP
+
+**Bugfixes**
+* Make it possible to move folders containing folders
+
+**New features**
+* Allow users to hide the "Download" button on files in their public archives
+
 ## September 21, 2022
 **Process**
 * Activate and enforce a PHP linting rule to forbid redundant PHP doc tags
