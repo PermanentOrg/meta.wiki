@@ -1,5 +1,17 @@
 # 2022
 
+## October 13, 2022
+**New features**
+* New design for banner on share preview page
+
+**Bugfixes**
+* Fix DateTimeHelper error
+* Fix bugs with processing invitations
+
+**Process**
+* Linting and code readability: remove unnecessary curly braces
+* Delete more deprecated endpoints
+
 ## October 6, 2022
 **Process**
 * Rename /myfiles url to /private
