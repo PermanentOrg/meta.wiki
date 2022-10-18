@@ -1,5 +1,14 @@
 # 2022
 
+## October 18, 2022
+**Bugfixes**
+* Fix a bug that caused errors viewing imported FamilySearch memories
+* Fix a bug that caused errors opening public folders
+
+**Process**
+* Remove sensitive data from error objects so the useful parts of those objects can be freely returned to the caller
+* Activate downtime notice banner for next week's database migration
+
 ## October 13, 2022
 **New features**
 * New design for banner on share preview page
