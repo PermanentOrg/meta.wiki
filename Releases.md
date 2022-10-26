@@ -1,5 +1,16 @@
 # 2022
 
+## October 25, 2022
+**Bugfixes**
+* Donation form accepts two entries in a row
+* Send share activity emails as designed
+* Return certain booleans as integers, for backwards compatibility
+* Fix owner permissions on all uploads to a shared folder
+
+**Process**
+* Use a PostgreSQL database instead of MySQL
+* Linting: no spaces before commas in arrays
+
 ## October 18, 2022
 **Bugfixes**
 * Fix a bug that caused errors viewing imported FamilySearch memories
