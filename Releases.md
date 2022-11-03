@@ -1,5 +1,19 @@
 # 2022
 
+## November 3, 2022
+**Bugfixes**
+* Fix bug handling hanging separators on search queries
+* Disable folder thumbnails in archive manager
+
+**Process**
+* Delete MySQL tests
+* Update `/share/generateShareLink` endpoint to allow caller to set defaultAccessRole
+
+**New Features**
+* Show reCAPTCHA before verifying phone numbers
+* Add `/tag/getTagsByArchiveAndType` endpoint
+* Add functionality to send a different welcome email for a specific invitation code
+
 ## October 25, 2022
 **Bugfixes**
 * Donation form accepts two entries in a row
