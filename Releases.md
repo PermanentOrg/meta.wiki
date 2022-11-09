@@ -1,5 +1,9 @@
 # 2022
 
+## November 9, 2022
+**New Features**
+* Updated custom metadata UI in archive manager
+
 ## November 3, 2022
 **Bugfixes**
 * Fix bug handling hanging separators on search queries
