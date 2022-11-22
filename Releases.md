@@ -1,5 +1,12 @@
 # 2022
 
+## November 22, 2022
+**New Features**
+* SFTP service deployed
+
+**Bugfixes**
+* Move and copy work as expected for shared items
+
 ## November 9, 2022
 **New Features**
 * Updated custom metadata UI in archive manager
