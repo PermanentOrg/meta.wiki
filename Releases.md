@@ -7,6 +7,12 @@
 **Bugfixes**
 * Move and copy work as expected for shared items
 
+**Process**
+* Deprecate unused endpoints
+* Linting: Enforce ordered imports
+* Update web-app dependency
+* Use new SSH port
+
 ## November 9, 2022
 **New Features**
 * Updated custom metadata UI in archive manager
