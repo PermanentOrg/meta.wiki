@@ -1,5 +1,20 @@
 # 2022
 
+## December 1, 2022
+**New Features**
+* Prompt for MFA code when changing password on an account with MFA enabled
+* Return trust token from `auth/verify` endpoint
+
+**Bugfixes**
+* Center banner images on public gallery
+* Wrap tags and custom metadata properly
+
+**Process**
+* Separate FusionAuth account creation from Permanent account creation
+* Add upload-service to docker-compose stac
+* Add static IPs to SFTP deployments
+
+
 ## November 22, 2022
 **New Features**
 * SFTP service deployed
