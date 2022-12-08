@@ -1,5 +1,13 @@
 # 2022
 
+## December 8, 2022
+**New Features**
+* Final change password updates for IdP upgrade
+
+**Process**
+* Linting: standardize phpdoc alignment
+* Dependency upgrades for web-app, upload-service, notification-service
+
 ## December 1, 2022
 **New Features**
 * Prompt for MFA code when changing password on an account with MFA enabled
