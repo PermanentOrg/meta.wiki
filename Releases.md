@@ -1,5 +1,18 @@
 # 2022
 
+## December 15, 2022
+**New Features**
+* Point local instances at a shared database running in docker
+* Add Dockerfile so stela can be run in its own container
+* Add support for v2 requests on POST folder
+
+**Bugfixes**
+* Fix for failing functional test 
+* Fix SQL syntax error in FTSFolderVOsInArchiveIdWithTags query
+
+**Process**
+* Dependency upgrades for  stela, notification-service, and upload-service
+
 ## December 8, 2022
 **New Features**
 * Final change password updates for IdP upgrade
