@@ -1,3 +1,20 @@
+# 2023
+
+## January 10, 2023
+**New Features**
+* Returns a JWT for future use a proof of authentication, and an auth token for use in FusionAuth MFA, from login endpoint
+* Support creating tags that aren't yet used on the backend
+* Create credentials in FusionAuth before creating any part of an account in Permanent
+* Separate keywords and custom metadata in the public archive file viewer
+* Support v2 requests to folder deletion endpoints
+* Add structure errors from v2 requests
+
+**Process**
+* Remove unnecessary CSRF tokens from v2 endpoint responses
+* Update dependencies in notification-service
+* Remove unused MySQL code
+* Remove deprecated endpoints
+
 # 2022
 
 ## December 15, 2022
