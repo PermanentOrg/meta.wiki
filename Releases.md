@@ -7,7 +7,7 @@
 * Create credentials in FusionAuth before creating any part of an account in Permanent
 * Separate keywords and custom metadata in the public archive file viewer
 * Support v2 requests to folder deletion endpoints
-* Add structure errors from v2 requests
+* Add structure to errors from v2 requests
 
 **Process**
 * Remove unnecessary CSRF tokens from v2 endpoint responses
