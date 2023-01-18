@@ -1,5 +1,16 @@
 # 2023
 
+## January 18, 2023
+**New Features**
+* Add new custom metadata manager
+* Remove custom metadata values from the tag manager
+
+**Process**
+* Remove more unused MySQL code
+* Activate and enforce phpdoc_annotation_without_dot linting rule
+* Throw useful ApiException for MicroserviceClient::MakeCurlRequest
+* Update Github actions in back-end
+
 ## January 10, 2023
 **New Features**
 * Separate keywords and custom metadata in the public archive file viewer
