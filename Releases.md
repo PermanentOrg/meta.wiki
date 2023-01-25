@@ -1,5 +1,17 @@
 # 2023
 
+January 25, 2023
+**Process**
+* Add wiggle room for JWT timestamps
+* presignedPost v2 now returns the url, not the whole object
+* Dependency updates for web-app, upload-service, and notification-service
+* Add all new users to Mailchimp (again)
+* Ignore deleted files when setting downloadName
+* Fix phpdoc indentation
+* Set up for Postgres migrations
+* Fix config loading
+* Paginate downloadName script
+
 ## January 18, 2023
 **New Features**
 * Add new custom metadata manager
