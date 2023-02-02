@@ -1,5 +1,22 @@
 # 2023
 
+## February 2, 2023
+**Bugfixes**
+* Style fixes on metadata in public gallery: scroll works and tags don't fall off the side of the page
+* Change password fix for users with MFA
+* Make breadcrumbs clickable in public archive
+
+**Process**
+* Linting: no alias tag and no "package" tag
+* Describe new migrations correctly in README
+* Tag new mailchimp entries with invitation type
+* Add giveaway banner in app
+* Dependency updates in donations-firebase and web-app
+
+**SFTP Service**
+* Update instructions for running rclone aggainst Permanent
+* Bugfixes: improved file vs folder detection, skip records that failed processing (i.e. have no original files), handle archive/folder paths with numbers in their names, get files for all records, get size and updated time of files correctly
+
 ## January 25, 2023
 **Process**
 * Add wiggle room for JWT timestamps
