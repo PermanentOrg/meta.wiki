@@ -14,7 +14,7 @@
 * Dependency updates in donations-firebase and web-app
 
 **SFTP Service**
-* Update instructions for running rclone aggainst Permanent
+* Update instructions for running rclone against Permanent
 * Bugfixes: improved file vs folder detection, skip records that failed processing (i.e. have no original files), handle archive/folder paths with numbers in their names, get files for all records, get size and updated time of files correctly
 
 ## January 25, 2023
