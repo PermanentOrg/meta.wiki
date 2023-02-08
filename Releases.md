@@ -1,5 +1,16 @@
 # 2023
 
+## February 7, 2023
+**New Features**
+* Added clarification on supported regions to phone number verification helptext
+
+**Process**
+* Added linting rules to enforce more consistency in phpdoc comments
+* Updated dependencies in `web-app`, `back-end`, `notification-service`, and `upload-service`
+
+**Bugfixes**
+* Updated the Debian Buster AMI used by our EC2 instances, fixing a breakage in our deploy process
+
 ## February 2, 2023
 **Bugfixes**
 * Style fixes on metadata in public gallery: scroll works and tags don't fall off the side of the page
