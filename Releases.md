@@ -1,5 +1,24 @@
 # 2023
 
+## February 23, 2023
+
+**New Features**
+* Add support for v2 requests on record deletions
+* Update v2 record endpoint to include all files
+
+**Process**
+* Remove some SSH keys
+* Activate database migrations
+* Do account signup in one API call
+* Add legacy_contact and directives tables
+* Update initial storage gift to 100 MB
+* Don't send welcome email to users with specific code
+* Remove our fork of vis-timeline in web-app and replace it with the standard release
+* Activate and enforce PHP linting rules: `phpdoc_summary`, `phpdoc_single_line_var_spacing`, `phpdoc_to_comment`, `phpdoc_types`.
+
+**Bugfixes**
+* Stop treating empty string after dot like a file extension
+
 ## February 7, 2023
 **New Features**
 * Added clarification on supported regions to phone number verification helptext
