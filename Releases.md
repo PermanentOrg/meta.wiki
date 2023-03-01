@@ -1,5 +1,13 @@
 # 2023
 
+## March 1, 2023
+**New Features**
+* SFTP: cache per user instead of per connection, handle AWS errors, allow null display dates
+
+**Process**
+* Notification service dependency update
+* Improve downloadName script to handle names ending in "."
+
 ## February 23, 2023
 
 **New Features**
