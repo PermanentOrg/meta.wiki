@@ -1,5 +1,17 @@
 # 2023
 
+## March 9, 2023
+**New Features**
+* Add default access role as new share link setting
+* Allow admins to transfer archive ownership (for legacy planning)
+
+**Bugfixes**
+* Remove uppercase extensions from displayName / user-visible title (to match behavior of lowercase extensions)
+
+**Process**
+* SFTP: use archiveNbr instead of archiveId in archive folder naming, show correct dates on folders, be smarter with caching
+* Limit to one trigger per directive
+
 ## March 1, 2023
 **New Features**
 * SFTP: cache per user instead of per connection, handle AWS errors, allow null display dates
