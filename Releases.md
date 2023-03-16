@@ -1,5 +1,14 @@
 # 2023
 
+## March 16, 2023
+**New Features**
+* Add link to Public Gallery page in archive manager
+
+**Process**
+* Activate and enforce `short_scalar_cast` PHP linting rule
+* Redirect to Fusion Auth in web-app when resetting password
+* Add reset password / signup deeplinks
+
 ## March 9, 2023
 **New Features**
 * Add default access role as new share link setting
