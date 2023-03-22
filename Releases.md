@@ -1,5 +1,20 @@
 # 2023
 
+## March 22, 2023
+**New Features**
+* Directive display screen (built and deployed, but currently hidden in the app itself)
+
+**Process**
+* Added `single_line_comment_style` linting rule to `back-end`
+
+**Bugfixes**
+* Prevent multiple directives of the same type on one archive
+* SFTP now fails explicitly on unimplemented delete
+* SFTP stops closing already closed files
+* SFTP no longer makes blocking filesystem calls
+* SFTP now forbids access to files that aren't done processing
+* SFTP now bypasses the cache when a file is missing
+
 ## March 16, 2023
 **New Features**
 * Add link to Public Gallery page in archive manager
