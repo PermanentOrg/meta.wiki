@@ -12,7 +12,7 @@
 * SFTP now fails explicitly on unimplemented delete
 * SFTP stops closing already closed files
 * SFTP no longer makes blocking filesystem calls
-* SFTP now forbids access to files that aren't done processing
+* SFTP now waits to access files until they're done processing
 * SFTP now bypasses the cache when a file is missing
 
 ## March 16, 2023
