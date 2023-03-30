@@ -1,5 +1,20 @@
 # 2023
 
+## March 30, 2023
+**Process**
+* Rotate token to make slack alerts work
+* Linting: single quotes everywhere, single space after construct
+* Take DELETE verb on folder/delete
+
+**Bugfixes**
+* Long archive names wrap on left side
+* Canceling out of the description field now works
+* Download works for files with commas in their names
+* Update session generation to use random_int
+* Make it possible to change archive type
+
+**Bugfixes**
+
 ## March 22, 2023
 **New Features**
 * Directive display screen (built and deployed, but currently hidden in the app itself)
