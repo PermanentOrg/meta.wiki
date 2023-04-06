@@ -1,5 +1,11 @@
 # 2023
 
+## April 6, 2023
+**Process**
+* Create v2 account access endpoint
+* Linting: enable `space_after_semicolon` rule
+* Add new routes for tabs in the Storage Dialog
+
 ## March 30, 2023
 **Process**
 * Rotate token to make slack alerts work
