@@ -1,5 +1,15 @@
 # 2023
 
+## April 12, 2023
+**New Features**
+* Archive type can now be updated
+* Directive edit screen now exists (but is hidden until the full feature launch)
+* SFTP now supports delete operations (but they're presently disabled for all users)
+
+**Process**
+* New linting rule on `back-end` standardizes style around increment operations
+* `dependabot` is now enabled for `upload-service`
+
 ## April 6, 2023
 **Process**
 * Create v2 account access endpoint
