@@ -1,5 +1,18 @@
 # 2023
 
+## April 13, 2023
+**New Features**
+- Add SFTP delete
+- Add enableSFTPDelete setting to backend
+
+**Bugfixes**
+- Handle FamilySearch keys case-insensitively
+
+**Process**
+- Add non-security dependabot to SFTP service and update a bunch of dependencies accordingly
+- Consistent function naming in SFTP service
+- Reorganize CI and deployment to make migrations run in CI
+
 ## April 12, 2023
 **New Features**
 * Archive type can now be updated
