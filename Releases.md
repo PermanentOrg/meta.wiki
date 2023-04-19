@@ -1,5 +1,18 @@
 # 2023
 
+## April 19, 2023
+**New Features**
+- SFTP/SDK: use the new "allow SFTP deletion" setting from backend
+
+**Bugfixes**
+- SFTP: throw more specific errors
+- SFTP: always resolve calls
+- Back-end: retry move operations
+
+**Process**
+- Linting: ternary operator spaces
+- SFTP dependency updates
+
 ## April 13, 2023
 **New Features**
 - Add SFTP delete
