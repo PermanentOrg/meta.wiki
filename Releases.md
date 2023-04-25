@@ -1,5 +1,15 @@
 # 2023
 
+## April 25, 2023
+**Process**
+- Dependency updates in SFTP service
+- stela's POST /directive endpoint takes steward account email instead of ID
+- add documentation to SFTP service
+
+**Bugfixes**
+- SFTP: fix parameter types for stat handlers
+- back-end: Update task runner so timeouts apply to document conversions
+
 ## April 19, 2023
 **New Features**
 - SFTP/SDK: use the new "allow SFTP deletion" setting from backend
