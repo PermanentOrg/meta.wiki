@@ -1,4 +1,12 @@
 # 2023
+## April 27, 2023
+**Process**
+- Dependency updates in back end
+- Enabled linting rules in back end: `trim_array_spaces`, `trailing_comma_in_multiline`
+
+**New Features**
+- Add ability to navigate the metadata editor with the tab key
+- Add the feature to zoom in and pan around images
 
 ## April 25, 2023
 **Process**
