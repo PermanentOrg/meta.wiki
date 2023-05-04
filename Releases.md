@@ -1,4 +1,25 @@
 # 2023
+
+## May 4, 2023
+**Process**
+* Upgrade to Angular 15
+* Linting: unary_operator_spaces, visibility_required
+* Deploy stela to staging
+* Update Node to 14 on backend
+* Upgrade SFTP service dependencies
+* Upgrade upload service dependencies
+* Upgrade notification service dependencies
+
+**Bugfixes**
+* Show full name of file or folder on hover in public gallery
+* Increase MaxRequestWorkers to mitigate against SFTP-caused crashes
+* Stop fatal errors when an incorrect share link is opened
+* Fix share preview toggle
+
+**New features**
+* Backend support for search in public archives
+* Add timestamps to legacy contact table (part of directives)
+
 ## April 27, 2023
 **Process**
 - Dependency updates in back end
