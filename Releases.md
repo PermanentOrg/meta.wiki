@@ -1,5 +1,21 @@
 # 2023
 
+## May 11, 2023
+**Process**
+* Enable manual runs of the more holistic functional tests
+* Configure linting rules in `back-end`
+* Update `sftp-service` dependencies
+* Apply Prettier formatting in more of `back-end`
+* Remove deprecated /account/getAllAccounts endpoint
+* Update `upload-service` dependencies
+
+**New Features**
+* Connect directive screens (still hidden in production) in web app to the directives API
+
+**Bugfixes**
+* Use maximum resolution images when zooming
+* Fix search by tag
+
 ## May 4, 2023
 **Process**
 * Upgrade to Angular 15
