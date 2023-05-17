@@ -9,7 +9,7 @@
 * Fix error preventing TIF files from being viewed
 
 **New Features**
-* Public archives are redesigned with a search bar
+* Public archives are redesigned, including a new search bar
 
 ## May 11, 2023
 **Process**
