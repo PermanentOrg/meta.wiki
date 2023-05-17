@@ -1,5 +1,16 @@
 # 2023
 
+## May 17, 2023
+**Process**
+* Update `sftp-service` dependencies
+* Use `country-list` package instead of vendored dataset in web-app
+
+**Bugfixes**
+* Fix error preventing TIF files from being viewed
+
+**New Features**
+* Public archives now have a search bar
+
 ## May 11, 2023
 **Process**
 * Enable manual runs of the more holistic functional tests
