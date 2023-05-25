@@ -1,5 +1,18 @@
 # 2023
 
+## May 25, 2023
+**Process**
+* SFTP service dependency upgrades
+* Undeprecate /archive/getByArchiveId endpoint
+
+**Bugfixes**
+* Fixed archive title display in public archive
+* Made HTML formatting appear correctly on public archives
+
+**Stela updates**
+* Fix SSL cert
+* Return a steward object with name and email instead of just the account id
+
 ## May 17, 2023
 **Process**
 * Update `sftp-service` dependencies
