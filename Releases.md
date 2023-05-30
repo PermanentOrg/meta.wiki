@@ -1,5 +1,15 @@
 # 2023
 
+## May 30, 2023
+**Process**
+* Dependency upgrades in the SFTP service and web app
+
+**Bugfixes**
+* Longer archive descriptions no longer cause the archive title and search bar to overlap with the banner image.
+
+**New Features**
+* Add directives modal (hidden until the full legacy planning release)
+
 ## May 25, 2023
 **Process**
 * SFTP service dependency upgrades
