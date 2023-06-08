@@ -1,5 +1,22 @@
 # 2023
 
+## June 8, 2023
+**Bugfixes**
+* Use proper file extension when downloading converted files
+* Fix bug where Archive Profile can't open
+* Log out users when their authentication token is expired
+* Point web-app to proper API subdomains
+* Recolor archive settings modal to be blue
+
+**Process**
+* sftp-service dependency updates
+* Use updated version of node for upload service
+* Add custom redirect
+
+**New Features**
+* Add legacy contact modal screens (currently not used in the web-app)
+* Add legacy contact API methods to web-app
+
 ## May 30, 2023
 **Process**
 * Dependency upgrades in the SFTP service and web app
