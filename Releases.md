@@ -1,4 +1,19 @@
 # 2023
+## June 14, 2023
+**Legacy planning**
+* Automate prod deployments for stela
+* Allow clearing note to the steward
+* Create the legacy contact modal
+* Add option to send legacy plan email on ownership transfer, with note
+* Let users with MFA see legacy planning
+* Show error when trying to update steward to a non-account-holder
+* Stop accounts from setting themselves as legacy contact or steward
+* Email new legacy contacts and new archive stewards
+* Send emails from stela (with MailChimp Transactional API)
+* Final legacy planning front-end changes (from QA)
+
+**Process**
+* Fix SFTP remote address documentation
 
 ## June 8, 2023
 **Bugfixes**
