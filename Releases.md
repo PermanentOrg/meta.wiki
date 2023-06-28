@@ -1,4 +1,24 @@
 # 2023
+
+## June 28, 2023
+**New Features**
+* Add support for multipart upload on the backend
+* Add reminder to claim additional storage to the welcome message for users who have storage to claim
+* Add "show more" option to view or hide long archive descriptions
+* Add payer account property to archives (not yet in use)
+* Add option to download original or converted version of files
+* Add an endpoint to retrieve the promo code an account signed up with
+* Add an endpoint to retrieve all tags on public items in an archive
+
+**Process**
+* Use the /data volume for temporary storage in the SFTP service
+
+**Bugfixes**
+* Copy corrections in frontend (related to account funding and ownership transfer)
+* Flatten multilayer images when converting to .jpgs for in-browser display (previously this conversion failed)
+* Fix unclickable links in public archives
+* When an archive is transferred to a new owner, the old owner now becomes a manager instead of a curator
+
 ## June 14, 2023
 **Legacy planning**
 * Automate prod deployments for stela
