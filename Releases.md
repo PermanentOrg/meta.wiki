@@ -1,5 +1,17 @@
 # 2023
 
+## June 30, 2023
+**Bugfixes**
+* Eliminated a security vulnerability
+* Fix arrow buttons for navigating between files
+* Fix arrow key navigation while editing metadata
+* Fix PDF display on mobile
+
+## June 29, 2023
+**Bugfixes**
+* Restore search by tag functionality
+* Fix display of spreadsheets, presentations, and .txt files
+
 ## June 28, 2023
 **New Features**
 * Add support for multipart upload on the backend
