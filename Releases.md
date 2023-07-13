@@ -1,5 +1,15 @@
 # 2023
 
+## July 13, 2023
+**Process**
+* Unset archives' payer accounts if they become ineligible
+* Delete deprecated connector endpoints
+* Set up linting on web-app repository
+* web-app and sftp-service dependency upgrades
+
+**New Features**
+* Use multipart uploads in web app for files over 100MB
+
 ## June 30, 2023
 **Bugfixes**
 * Eliminated a security vulnerability
