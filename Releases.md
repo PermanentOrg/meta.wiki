@@ -1,5 +1,17 @@
 # 2023
 
+## July 19, 2023
+**Bugfixes**
+* Stop regenerating CDN urls on displayName change
+* Make search work with multiple sequential separators
+**New features**
+* Get all public tags for an archive
+* Gift storage endpoint
+**Process**
+* Set up Sentry for stela
+* Add newline-after-import linting rule for web-app
+* Delete deprecated device/used endpoint
+
 ## July 13, 2023
 **Process**
 * Unset archives' payer accounts if they become ineligible
