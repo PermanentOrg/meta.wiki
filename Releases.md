@@ -4,9 +4,11 @@
 **Bugfixes**
 * Stop regenerating CDN urls on displayName change
 * Make search work with multiple sequential separators
+
 **New features**
 * Get all public tags for an archive
 * Gift storage endpoint
+
 **Process**
 * Set up Sentry for stela
 * Add newline-after-import linting rule for web-app
