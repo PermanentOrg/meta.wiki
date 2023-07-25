@@ -1,5 +1,18 @@
 # 2023
 
+## July 25, 2023
+**Bugfixes**
+* Fix keyword and custom metadata editing in the full screen editor
+
+**New Features**
+* Archive owners and managers can now set themselves as the payer account for an archive
+* Welcome messages are now more personalized based on how a new user signed up
+
+**Process**
+* Delete deprecated invite endpoints
+* Dependency updates in `web-app` and `back-end`
+* Generate usable folder thumbnails on the back end
+
 ## July 19, 2023
 **Bugfixes**
 * Stop regenerating CDN urls on displayName change
