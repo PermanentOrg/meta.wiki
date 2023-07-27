@@ -1,5 +1,13 @@
 # 2023
 
+## July 27, 2023
+**Process**
+* More logging of errors for SFTP
+* Bump SFTP dependency
+
+**Bugfixes**
+* Archive profile modal always opens
+
 ## July 25, 2023
 **Bugfixes**
 * Fix keyword and custom metadata editing in the full screen editor
