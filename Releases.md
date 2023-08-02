@@ -1,5 +1,18 @@
 # 2023
 
+## August 2, 2023
+**Process**
+* Bump dependencies for notification-service, sftp-service, stela, and upload-service
+* Do not run terraform validation for stela when it's not modified
+* Enable web-app linting rules: import/no-default-export, import/no-duplicates, import/no-extraneous-dependencies
+
+**Bugfixes**
+* Standardize sending empty object instead of empty array from back-end
+* Validate giftStorage requests
+
+**New Features**
+* Add payer account storage endpoint
+
 ## July 27, 2023
 **Process**
 * More logging of errors for SFTP
