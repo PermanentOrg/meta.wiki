@@ -1,5 +1,24 @@
 # 2023
 
+## August 9, 2023
+
+**Process**
+* Dependency updates for sftp-service, permanent-sdk, and upload-service
+* Update SDK to Node 18
+* Delete deprecated location endpoints from back end
+* Change instances of "family" to "group" in web app
+* Set up new end-to-end (functional) test
+* New linting rules on webapp
+* Fix environment typing errors on webapp
+* Make dependabot faster and better targeted for permanent-sdk
+
+**Bugfixes**
+* Make folder creation requests in small batches
+
+**New features**
+* Add an admin endpoint to trigger folder thumbnail generation
+* Install/integrate Mixpanel into the webapp
+
 ## August 2, 2023
 **Process**
 * Bump dependencies for notification-service, sftp-service, stela, and upload-service
