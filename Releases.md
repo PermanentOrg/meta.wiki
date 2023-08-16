@@ -1,5 +1,24 @@
 # 2023
 
+## August 16, 2023
+
+**Process**
+* Activate new linting rules in `web-app`
+* Dependency updates in `upload-service`
+* Dependency updates in `sftp-service`
+
+**Bugfixes**
+* Stop trying to use deleted records as folder thumbnails
+* Fix a bug wherein cached login data on the frontend can cause the app to hang if the user isn't actually logged in
+* Handle non-sequential writes correctly in SFTP
+
+**New Features**
+* Add a service to clean up temporary files created by the SFTP service
+* Add alt text field to records (backend only so far)
+* Add support for processing smaller, more carefully specified batches with the folder thumbnail regeneration endpoint
+* Add messages to SFTP failure statuses
+* Display available storage for archives with payer accounts
+
 ## August 9, 2023
 
 **Process**
