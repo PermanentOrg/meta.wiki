@@ -1,5 +1,11 @@
 # 2023
 
+## August 23, 2023
+**Process**
+* Dependency updates in web-app, upload-service, notification-service, and sftp-service.
+* Update linting in sftp-service.
+* Update featured archives in public gallery.
+
 ## August 16, 2023
 
 **Process**
