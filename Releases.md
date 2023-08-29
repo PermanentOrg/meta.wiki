@@ -1,5 +1,15 @@
 # 2023
 
+## August 29, 2023
+**Process**
+* Update featured archives
+* Add MixPanel event for signup
+* Upgrade upload-service to node 16
+* Upgrade notification-service to node 16
+* Add linting rules to `web-app`
+* Dependency updates in `sftp-service`
+* Dependency updates in `upload-service`
+
 ## August 23, 2023
 **Process**
 * Dependency updates in web-app, upload-service, notification-service, and sftp-service.
