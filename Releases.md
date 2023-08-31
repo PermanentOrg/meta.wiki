@@ -1,5 +1,13 @@
 # 2023
 
+## August 31, 2023
+**Process**
+* Dependency upgrades in `sftp-service`
+* Set Mailchimp tags in test environments
+
+**Bugfixes**
+* Fix scrolling when signing up through a share link
+
 ## August 29, 2023
 **Process**
 * Update featured archives
