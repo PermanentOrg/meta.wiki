@@ -1,5 +1,21 @@
 # 2023
 
+## September 6. 2023
+**Process**
+* Enable two new linting rules for web-app
+* Dependency updates for upload-service
+* Dependency updates for sftp-service
+* Add SSH key for a contractor
+* Change node installation path
+* Update SFTP to node 18
+
+**Bugfixes**
+* Use correct content type for jpg files, to fix FamilySearch integration
+* Search now returns expected results in the workspace
+
+**New features**
+* New functional sign up test suite
+
 ## August 31, 2023
 **Process**
 * Dependency upgrades in `sftp-service`
