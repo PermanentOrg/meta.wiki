@@ -1,5 +1,21 @@
 # 2023
 
+## September 15, 2023
+**Process**
+* Switch PHP/Apache config to mpm_event + php-fpm
+* Add mixpanel events to goal setting flow
+* Dependency updates for  upload-service
+* Dependency updates for sftp-service
+
+**New Features**
+* New onboarding flow focusing on goal setting
+* Add alt text metadata field
+
+**Bugfixes**
+* Fix "keep me logged in" functionality
+* Fix grid/list display buttons
+* Fix error when signing into a new account with multifactor authentication enabled
+
 ## September 6. 2023
 **Process**
 * Enable two new linting rules for web-app
