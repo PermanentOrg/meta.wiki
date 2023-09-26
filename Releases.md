@@ -1,5 +1,10 @@
 # 2023
 
+## September 26, 2023
+**Process**
+* Dependency updates for sftp-service
+* Dependency updates for upload-service
+
 ## September 15, 2023
 **Process**
 * Switch PHP/Apache config to mpm_event + php-fpm
