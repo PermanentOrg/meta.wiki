@@ -1,5 +1,22 @@
 # 2023
 
+## October 4, 2023
+**Process**
+* Refresh auth tokens for SFTP service
+* Update sftp-service dependencies
+* Delete deprecated API endpoints
+
+**Bugfixes**
+* Fix email and phone verification
+* Storage bar updates after uploading/deleting files
+* Use branded icons for image zooming
+* Remove extra slash from public archive link
+
+**New features**
+* Users can navigate through tags with keyboard arrow buttons
+* Add featured archives to database
+* Add endpoints to manage featured archives
+
 ## September 26, 2023
 **Process**
 * Dependency updates for sftp-service
