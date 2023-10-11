@@ -1,5 +1,17 @@
 # 2023
 
+## October 11, 2023
+**Process**
+* Dependency updates in notification-service, upload-service, sftp-service, and web-app
+* Fix some unreliable web-app tests
+* Check space before gifting storage
+
+**Bugfixes**
+* Fix access roles on items returned by shares
+* Fix zip file downloads of shared records and folders
+* Extend duration of system messages in web-app
+* Show "Add Tags" label even if tags already exist
+
 ## October 4, 2023
 **Process**
 * Refresh auth tokens for SFTP service
