@@ -1,5 +1,13 @@
 # 2023
 
+## October 17, 2023
+**Process**
+* Added a test coverage analyzer to web-app
+* Dependency updates in upload-service and sftp-service
+
+**Bugfixes**
+* Users invited with a storage gift can now sign up even if the inviter doesn't have enough storage to make the gift
+
 ## October 11, 2023
 **Process**
 * Dependency updates in notification-service, upload-service, sftp-service, and web-app
