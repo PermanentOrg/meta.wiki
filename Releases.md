@@ -1,5 +1,10 @@
 # 2023
 
+## October 18, 2023
+**Process**
+* Add a new invitation code that doesn't get system-generated emails
+* Add a new activity type for non-system-generated emails
+
 ## October 17, 2023
 **Process**
 * Added a test coverage analyzer to web-app
