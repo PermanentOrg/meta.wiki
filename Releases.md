@@ -1,5 +1,20 @@
 # 2023
 
+## October 25, 2023
+**Process**
+* Improved SFTP docs
+* Upgrade Storybook and dependencies
+* Update SFTP service, notification-service, stela, and upload-service dependencies
+* Add human-readable transaction types for gifting
+
+**Bugfixes**
+* Show redeemed storage in storage bar immediately
+* Tags persist on scroll in folders
+* Search works with quotation marks
+
+**Features**
+* Backend: transfer storage when an invitation with a gift is first created
+
 ## October 18, 2023
 **Process**
 * Add a new invitation code that doesn't get system-generated emails
