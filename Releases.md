@@ -1,5 +1,20 @@
 # 2023
 
+## November 1, 2023
+**New Features**
+- Storage gifting feature interface
+- Show gifting amount in invitations
+- Add /billing/gift endpoint
+- Add notification email send for gift recipients
+
+**Process**
+- Give invitees 100 MB
+- Enable additional linting rule in web-app
+
+**Bugfixes**
+- Upsert to mailchimp on account creation
+- Fix parameters in GetToEmailNotificationVOs query
+
 ## October 25, 2023
 **Process**
 * Improved SFTP docs
