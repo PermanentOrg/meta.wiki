@@ -1,5 +1,14 @@
 # 2023
 
+## November 7, 2023
+**Process**
+- Refactor temporary storage in sftp-service
+- Dependency updates in sftp-service, upload-service, and donations-firebase
+
+**Bugfixes**
+- A missing value in a FamilySearch fact object no longer causes an error
+- A colon in a search query no longer causes an error
+
 ## November 1, 2023
 **New Features**
 - Storage gifting feature interface
