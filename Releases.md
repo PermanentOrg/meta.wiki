@@ -1,5 +1,21 @@
 # 2023
 
+## November 15, 2023
+**Process**
+* refactor refresh tokens on SFTP
+* upload service dependency updates
+* sftp service dependency updates
+* remove anonymous checkbox for storage purchases
+
+**Bugfixes**
+* expand long titles in public archive
+
+**New features**
+* add bulk gifting endpoint
+* add email for gift recipients that already have an account
+* add UI for multiple gift recipients
+* autofill the storage signup promo code from a link
+
 ## November 7, 2023
 **Process**
 - Refactor temporary storage in sftp-service
