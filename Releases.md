@@ -1,5 +1,16 @@
 # 2023
 
+## November 29, 2023
+**Process**
+- Optimize caching in SFTP service
+- Include email in Mixpanel requests
+- Populate FileVOs in registerRecord response
+- Dependency upgrades for sftp-service
+
+**Bugfixes**
+- Fix bug with colon in search queries
+- Fix issues with panning in file viewer
+
 ## November 15, 2023
 **Process**
 * refactor refresh tokens on SFTP
