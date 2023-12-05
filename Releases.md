@@ -1,5 +1,21 @@
 # 2023
 
+## December 5, 2023
+**Process**
+- Upgrade `web-app` to Angular 16
+- Stop waiting to retrieve file data in the `sftp-service`, since it's now returned by `/registerRecord`
+- Dependency updates in `donations-firebase`, `sftp-service`, and `upload-service`
+- Onboarding emails are now sent from Mailchimp instead of through `back-end`
+
+**Bugfixes**
+- Folders with special characters in their names will no longer be duplicated on Permanent when syncing via SFTP/rclone
+- Custom metadata is now returned correctly from /folder/get (so will now display correctly for folders)
+
+**New Features**
+- Search within an archive now supports searching for internal substrings in file and folder names.
+- When searching archives, archives belonging to test accounts will no longer appear in the results.
+- Report upload time in the console on the web-app in test environments
+
 ## November 29, 2023
 **Process**
 - Optimize caching in SFTP service
