@@ -1,5 +1,26 @@
 # 2023
 
+## December 12, 2023
+**Bugfixes**
+- Return custom metadata correctly for folders
+- Make it easier to highlight text in modals
+- Make archive.public a boolean everywhere
+- Fix archive search
+- Return size for shared folders correctly
+- Fix archive rollback / hard deletion
+- Update permission checks for profile items and relationships
+
+**Process**
+- Improve event tracking
+- Update public archive design
+- Improve rclone usage documentation
+- Stop using ts-node in stela
+- Pin the permanent sdk in the sftp-service
+- Update sftp-service and upload-service dependencies
+
+**New features**
+- Add a setting to allow/disallow deletion over SFTP
+
 ## December 5, 2023
 **Process**
 - Upgrade `web-app` to Angular 16
