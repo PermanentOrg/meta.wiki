@@ -1,5 +1,22 @@
 # 2023
 
+## December 10, 2023
+**Bugfixes**
+- Confirmation message for upload to a public folder now appears when file is submitted via drag-and-drop
+- Display an error message when upload is attempted with a zero-byte file
+- Viewers can now get links to public archive items
+- Public gallery page no longer redirects users with invalid sessions to the login page
+- Attempting to create an archive without a session now causes the correct error
+
+**Process**
+- Enable linting rules in web-app
+- Improve formatting in back-end
+- Dependency updates in sftp-service, upload-service, and back-end
+- Remove unused Facebook integration code from back-end
+- Update back-end to PHP 7.4
+- Standardize how apt source files are copied to images
+- Install packer plugins explicitly during image builds
+
 ## December 12, 2023
 **Bugfixes**
 - Return custom metadata correctly for folders
