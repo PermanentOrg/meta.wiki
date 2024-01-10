@@ -1,6 +1,6 @@
 # 2023
 
-## December 10, 2023
+## January 10, 2024
 **Bugfixes**
 - Confirmation message for upload to a public folder now appears when file is submitted via drag-and-drop
 - Display an error message when upload is attempted with a zero-byte file
