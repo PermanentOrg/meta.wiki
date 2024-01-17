@@ -1,4 +1,15 @@
-# 2023
+# 2024
+
+## January 17, 2024
+**Bugfixes**
+- Fix error in Firebase JWT validation
+- Fix issue with permissions in share link generation
+
+**Process**
+- Upgrade back-end, upload-service, and sftp-service dependencies
+- Update Mixpanel events in web-app
+- Upgrade to PHP 8.3
+- Upgrade to Debian 11
 
 ## January 10, 2024
 **Bugfixes**
@@ -16,6 +27,8 @@
 - Update back-end to PHP 7.4
 - Standardize how apt source files are copied to images
 - Install packer plugins explicitly during image builds
+
+# 2023
 
 ## December 12, 2023
 **Bugfixes**
