@@ -1,5 +1,11 @@
 # 2024
 
+# January 19, 2024
+**Bugfixes**
+- Fix some PHP deprecation warnings
+- Reduce Sentry sampling rate
+- Fix large file uploads
+
 ## January 17, 2024
 **Bugfixes**
 - Fix error in Firebase JWT validation
