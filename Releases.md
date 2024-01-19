@@ -1,6 +1,6 @@
 # 2024
 
-# January 19, 2024
+## January 19, 2024
 **Bugfixes**
 - Fix some PHP deprecation warnings
 - Reduce Sentry sampling rate
