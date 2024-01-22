@@ -1,5 +1,16 @@
 # 2024
 
+## January 22, 2024
+**Bugfixes**
+- Share link creation permissions check
+
+**Process**
+- Upgrade PHP libphonenumber and call Guzzle correctly
+- Stop setting dynamic properties in VO constructors
+
+**New features**
+- Login is case-insensitive
+
 ## January 19, 2024
 **Bugfixes**
 - Fix some PHP deprecation warnings
