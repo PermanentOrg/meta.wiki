@@ -1,5 +1,11 @@
 # 2024
 
+## January 23, 2024
+**Process**
+- New deeplinking updates for Android and iOS
+- Deprecation fixes: fix casting to int, remove utf8_decode and utf8_encode, check for null argument to is_file, update Stripe client, stop passing null to DateTime constructor
+- Error (instead of warn) on new web-app linting rule
+
 ## January 22, 2024
 **Bugfixes**
 - Share link creation permissions check
