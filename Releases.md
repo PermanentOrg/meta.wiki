@@ -1,5 +1,16 @@
 # 2024
 
+## January 25, 2024
+**Process**
+- New deeplinking updates for iOS
+
+**Bugfixes**
+- FusionAuth account IDs are now recorded in all account creation flows
+
+**New Features**
+- /share/generateShareLink now supports v2 requests
+- Profile information of public archives can now expand/collapse on mobile web
+
 ## January 23, 2024
 **Process**
 - New deeplinking updates for Android and iOS
