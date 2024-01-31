@@ -1,5 +1,19 @@
 # 2024
 
+## January 30, 2024
+**Process**
+- Dependency updates in upload-service and sftp-service
+- Added /admin/account/set_null_subjects endpoint to clean up accounts missing subjects due to age or the bug we fixed last week
+- Update the transaction email client library in back-end
+
+**Bugfixes**
+- Fixed authentication bug in /share/updateShareLink
+- The assetlinks.json file used for Android deeplinking will now be properly set on the backend instance
+
+**New Features**
+- Added "Your Public Archives" section to public gallery
+- /share/generateShareLink now supports v2 requests
+
 ## January 25, 2024
 **Process**
 - New deeplinking updates for iOS
