@@ -1,5 +1,23 @@
 # 2024
 
+## February 7, 2024
+
+**Process**
+* Add and enforce new back-end linting rules
+* Web-app, sftp-service, and upload-service dependency updates
+* Upgrade to Angular 17
+
+**Bugfixes**
+* Fix how profile completion percentage is calculated
+* Handle error if ProcessUploadedRecord can't find the file
+* Throw invalid request error if tags is empty string in v2 search
+* Fix permission check when updating profile items
+* Return full SharebyUrlVO on successful share link update
+
+**New Features**
+* Fetch featured archives from API
+* Accept v2 requests to /share/updateShareLink
+
 ## January 30, 2024
 **Process**
 - Dependency updates in upload-service and sftp-service
