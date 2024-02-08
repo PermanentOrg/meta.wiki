@@ -1,5 +1,9 @@
 # 2024
 
+## February 8, 2024
+**Bugfixes**
+* Fixed issue with picking a new banner/profile image.
+
 ## February 7, 2024
 
 **Process**
