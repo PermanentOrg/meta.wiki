@@ -1,5 +1,14 @@
 # 2024
 
+## February 14, 2024
+**Process**
+- PHP linting rules
+- Handle a file not found error so the client gets a sensible response
+
+**New Features**
+- Tell the user the destination of their uploaded file(s)
+- Indicate which fields are editable in the record editor
+
 ## February 8, 2024
 **Bugfixes**
 * Fixed issue with picking a new banner/profile image.
