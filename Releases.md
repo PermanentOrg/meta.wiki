@@ -1,5 +1,16 @@
 # 2024
 
+## February 21, 2024
+**Process**
+- New linting rule in back-end
+- CI fix in back-end
+- Dependency updates in web-app
+
+**New Features**
+- Banner to direct users to the mobile app on mobile web
+- Add RootsTech 2024 promo codes
+- New toggle component in web-app (added, not yet used)
+
 ## February 14, 2024
 **Process**
 - PHP linting rules
