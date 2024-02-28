@@ -1,5 +1,24 @@
 # 2024
 
+## February 28, 2024
+**Process**
+- New button component and form input component for GLAM
+- New key source for PHP packages
+- Enforce more PHP linting rules
+- Update dependencies for upload-service, donations-firebase, and stela
+- Add a new event table
+- Accept the "group" type for archives
+- Remove deprecated PHP constant
+- Speed up stela local tests
+- Update back-end Twilio client
+
+**Bugfixes**
+- Fix copying folders
+- Fix public search
+
+**New features**
+- Display text files in the browser
+
 ## February 21, 2024
 **Process**
 - New linting rule in back-end
