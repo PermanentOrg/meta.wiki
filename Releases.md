@@ -1,5 +1,15 @@
 # 2024
 
+## March 6, 2024
+**Process**
+- Update dependencies for donations-firebase, sftp-service, and upload-service.
+- Enforce more PHP linting rules
+- Enforce more web-app linting rules
+
+**Bugfixes**
+- Fix rare web-app test failure
+- Fix permission errors when searching in subfolders
+
 ## February 28, 2024
 **Process**
 - New button component and form input component for GLAM
