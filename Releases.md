@@ -1,5 +1,20 @@
 # 2024
 
+## March 12, 2024
+**Process**
+- Dependency updates in sftp-service, upload-service, and web-app
+- New linting rules in back-end
+- Update node version in upload-service's Dockerfile (used for testing)
+- web-app now passes archive type "group" instead of "family" in API calls
+
+**Bugfixes**
+- Stop passing nulls to PHP functions for which this is deprecated
+- Pass a valid comparison function to PHP's usort function
+
+**New Features**
+- Added POST /api/v2/event endpoint for recording events in our database (and optionally Mixpanel)
+- Added POST /api/v2/promo endpoint, allowing admins to create promo codes
+
 ## March 6, 2024
 **Process**
 - Update dependencies for donations-firebase, sftp-service, and upload-service.
