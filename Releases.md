@@ -1,5 +1,18 @@
 # 2024
 
+## March 28, 2024
+**Process**
+- Update donations-firebase, web-app, upload-service, sftp-service, notifications-service, stela dependencies
+- New linting rules for PHP
+- Prettier formatting for PHP
+- Explicitly add a folder link to shares
+- Fix more strtolower deprecation warnings
+
+**New features**
+- Give users a specific error if an upload fails because of permissions
+- Add glam checkbox
+- Send Mixpanel calls to the back-end API from the web-app
+
 ## March 12, 2024
 **Process**
 - Dependency updates in sftp-service, upload-service, and web-app
