@@ -1,5 +1,11 @@
 # 2024
 
+## April 3, 2024
+**Process**
+- Update donations-firebase, web-app, upload-service, notifications-service dependencies
+- Prettier formatting for PHP
+- Fix inconsistent web-app unit tests
+
 ## March 28, 2024
 **Process**
 - Update donations-firebase, web-app, upload-service, sftp-service, notifications-service, stela dependencies
