@@ -1,5 +1,18 @@
 # 2024
 
+## April 10, 2024
+**Process**
+- Formatting improvements in back-end
+- Github actions update in web-app
+- New linting rule in web-app
+- Dependency updates in upload-service
+- Rotate FusionAuth API key
+- Documentation updates in stela
+
+**Bugfixes**
+- Attempting to send a text message to a missing phone number now results in the correct error
+- You can now upload a file multiple times in a row without refreshing
+
 ## April 3, 2024
 **Process**
 - Update donations-firebase, web-app, upload-service, notifications-service dependencies
