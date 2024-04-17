@@ -1,5 +1,20 @@
 # 2024
 
+## April 17, 2024
+**Bugfixes**
+- Let users log in even if they are removed from their default archive
+- Store emails in lowercase
+- Fix copy so that we don't have orphaned records with no parent folder
+
+**Process**
+- Add account space to /login response
+- donations-firebase, notification-service, sftp-service, upload-service dependency updates
+- Update Stripe API and client
+- URL-encode filenames in tests
+
+**New features**
+- Add admin endpoint to recalculate record thumbnails
+
 ## April 10, 2024
 **Process**
 - Formatting improvements in back-end
