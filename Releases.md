@@ -1,5 +1,16 @@
 # 2024
 
+## April 25, 2024
+**Bugfixes**
+- Fix bug causing left side archive info to not match the file list items displayed
+
+**Process**
+- Remove Facebook integration messaging from web-app
+- Refactor web-app MessageService
+
+**New features**
+- Add new checklist endpoint
+
 ## April 17, 2024
 **Bugfixes**
 - Let users log in even if they are removed from their default archive
