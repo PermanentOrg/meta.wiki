@@ -1,5 +1,15 @@
 # 2024
 
+## April 30, 2024
+**Bugfixes**
+- Prevent left hand panel and file workspace from getting out of sync regarding which archive a user is in
+- Handle text wrapping better in item descriptions
+- Fix upload button for older browsers
+
+**Process**
+- Refactored RecordVO and added tests in web-app
+- Dependency updates in upload-service and sftp-service
+
 ## April 25, 2024
 **Bugfixes**
 - Fix bug causing left side archive info to not match the file list items displayed
