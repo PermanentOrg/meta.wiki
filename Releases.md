@@ -1,5 +1,14 @@
 # 2024
 
+## May 9, 2024
+**Process**
+- Fix web-app CI
+- Update dependencies for web-app, sftp-service, back-end, donations-firebase, and upload-service
+- Store files in /originals folder on S3
+
+**New features**
+- Folder caching on web app
+
 ## April 30, 2024
 **Bugfixes**
 - Prevent left hand panel and file workspace from getting out of sync regarding which archive a user is in
