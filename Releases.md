@@ -1,5 +1,22 @@
 # 2024
 
+## May 30, 2024
+**Process**
+- Update dependencies for sftp-service and upload-service.
+- Delete unused MySQL migration scripts
+- Various back-end code formatting changes with Prettier
+- Enable new linting rules in web-app
+- Call certain V1 endpoints with Authorization header in web-app
+
+**New Features**
+- Add description field to searched items
+- Add account property to hide checklist
+- New endpoint for getting two-factor auth information
+- New web-app component for selecting archive typ
+- Include device data on mixpanel events
+- Record analytics events on some back-end endpoint calls
+
+
 ## May 9, 2024
 **Process**
 - Fix web-app CI
