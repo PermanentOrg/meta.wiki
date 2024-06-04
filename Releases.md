@@ -1,5 +1,13 @@
 # 2024
 
+## June 4, 2024
+**Process**
+- Updated Debian instances to Debian 12
+- Dependency updates in upload-service and sftp-service
+
+**Bugfixes**
+- Stop erroneously sending donation receipts upon storage purchases
+
 ## May 30, 2024
 **Process**
 - Update dependencies for sftp-service and upload-service.
