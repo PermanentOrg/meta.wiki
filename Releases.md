@@ -1,5 +1,12 @@
 # 2024
 
+## June 12, 2024
+**Process**
+- Deploy Archivematica cleanup cron
+- Dependency updates for web-app, upload-service, and sftp-service
+
+**New features**
+- Implemented the API for the new member checklist
 ## June 4, 2024
 **Process**
 - Updated Debian instances to Debian 12
