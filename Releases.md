@@ -1,5 +1,15 @@
 # 2024
 
+## June 25, 2024
+**Process**
+- Dependency updates for donations-firebase, notification-service, sftp-service, stela, upload-service, and web-app
+- Format back-end code with prettier
+- Upgrade and configure codecov integration in web-app
+
+**New Features**
+- New 2FA management endpoints in stela
+- Add and adjust components for use in the new member checklist (not activated in production yet)
+
 ## June 12, 2024
 **Process**
 - Deploy Archivematica cleanup cron
