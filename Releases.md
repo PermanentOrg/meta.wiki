@@ -1,5 +1,26 @@
 # 2024
 
+## July 16, 2024
+**Process**
+- Formatting improvements in back-end
+- Standardize fixture naming in stela
+- Turn off computationally expensive unused Zoho integration job
+- Turn on performance tracking feature in database
+- Update Kubernetes version on EKS clusters
+- Dependency upgrades in sftp-service, upload-service, back-end
+
+**New Features**
+- Checklist only appears on default archives (checklist is still hidden in general)
+- Add day-of-week labels to the date picker
+- Use a Sunday to Saturday calendar for the date picker
+- Use SSL database connections for increased security
+- Integrate 2FA management API into the web-app (feature still hidden)
+- Redesigned create archive page (hidden)
+- Improve performance of endpoints heavily used in SFTP uploads by not unnecessarily locking the session
+
+**Bugfixes**
+- stela's IP extraction middleware now handles headers with a list of IPs
+
 ## June 25, 2024
 **Process**
 - Dependency updates for donations-firebase, notification-service, sftp-service, stela, upload-service, and web-app
