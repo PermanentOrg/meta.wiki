@@ -1,5 +1,13 @@
 # 2024
 
+## July 18, 2024
+**Process**
+- Add additional hidden code for redesigned onboarding
+- Dependency upgrade in web app
+
+**Bugfixes**
+- Remove CSS imports from web-app stylesheets
+
 ## July 16, 2024
 **Process**
 - Formatting improvements in back-end
