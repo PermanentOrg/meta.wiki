@@ -1,5 +1,9 @@
 # 2024
 
+## July 19, 2024
+**Bugfixes**
+- Fix some links being broken due to checklist code
+
 ## July 18, 2024
 **Process**
 - Add additional hidden code for redesigned onboarding
