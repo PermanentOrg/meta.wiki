@@ -1,5 +1,18 @@
 # 2024
 
+## July 25, 2024
+**New features**
+- User 2FA self management
+- Backend endpoint to allow leaving an archive (this will need front end changes to be useable)
+
+**Bugfixes**
+- Fix event calls
+
+**Process**
+- Improved documentation for setting up stela
+- Code to update account space asynchronously
+- Dependency updates for stela, upload-service, and sftp-service
+
 ## July 19, 2024
 **Bugfixes**
 - Fix some links being broken due to checklist code
