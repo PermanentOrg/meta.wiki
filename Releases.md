@@ -1,5 +1,18 @@
 # 2024
 
+## August 1, 2024
+**New Features**
+- New admin endpoint for fetching promo codes
+- Allow removing self from an archive
+- Enable new user checklist for new accounts
+- Add event for account updates
+
+**Process**
+- Dependency upgrades in sftp-service, web-app
+- Enable new linting rule in web-app
+- Add thumbnail256 field to record and folders
+- Add feature_flag table
+
 ## July 25, 2024
 **New features**
 - User 2FA self management
