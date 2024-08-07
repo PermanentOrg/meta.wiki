@@ -1,5 +1,21 @@
 # 2024
 
+## August 6, 2024
+**New Features**
+- Update navigation bar for redesigned onboarding flow (currently hidden)
+
+**Bugfixes**
+- Fix stela's request validation (this fixes a bug that was never deployed to production)
+
+**Process**
+- Dependency updates in upload-service and sftp-service
+- Use Angular's dialog module in web-app, replacing our outdated custom dialog module
+- Add a Mixpanel event for Tightknit sign-ins
+- Add thumbnail256 and thumbnail256CloudPath to RecordVO and FolderVO
+- Log an event (to the database and Mixpanel) on account updates
+- Use v2 requests to account/update in web-app
+
+
 ## August 1, 2024
 **New Features**
 - New admin endpoint for fetching promo codes
