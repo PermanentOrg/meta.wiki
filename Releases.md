@@ -1,5 +1,9 @@
 # 2024
 
+## August 22, 2024
+**Process**
+- Dependency updates in notification-service and sftp-service
+
 ## August 6, 2024
 **New Features**
 - Update navigation bar for redesigned onboarding flow (currently hidden)
