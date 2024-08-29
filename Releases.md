@@ -1,5 +1,18 @@
 # 2024
 
+## August 29, 2024
+**Process**
+- Dependency updates in sftp-service, upload-service, webapp
+- Make web-app compatible with a docker-based local environment
+- Added lambda handler for attaching Archivematica thumbnails to Permanent records (not yet active)
+
+**New Features**
+- Design changes to new onboarding screens (not yet visible)
+- Design changes to new Welcome to Permanent screen (not yet visible)
+
+**Bugfixes**
+- Fix reset password deeplinking on iOS tablets
+
 ## August 22, 2024
 **Process**
 - Dependency updates in notification-service and sftp-service
