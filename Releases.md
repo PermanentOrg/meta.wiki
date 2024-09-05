@@ -1,5 +1,18 @@
 # 2024
 
+## September 5, 2024
+**Process**
+- Dependency updates in sftp-service
+- Improvements to new onboarding screens (not yet visible)
+- Update source of Postgres and increase apache logging
+
+**Bugfixes**
+- Fix appearance of timeline view
+- Log out user when their authentication token expires when calling a V1 endpoint
+
+**New Features**
+- Display success/error message in gift code redemption modal
+
 ## August 29, 2024
 **Process**
 - Dependency updates in sftp-service, upload-service, webapp
