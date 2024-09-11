@@ -1,5 +1,13 @@
 # 2024
 
+## September 10, 2024
+**Process**
+- Dependency upgrades in upload-service, donations-firebase, sftp-service, and web-app
+- Design documentation of the future state of our authentication API has been added to stela
+
+**Bugfixes**
+- Admin-authenticated promo endpoints no longer erroneously return invalid request errors
+
 ## September 5, 2024
 **Process**
 - Dependency updates in sftp-service
