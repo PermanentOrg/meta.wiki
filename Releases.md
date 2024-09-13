@@ -1,4 +1,11 @@
 # 2024
+## September 13, 2024
+**Process**
+- Dependency upgrades in web-app
+- Improvements to new onboarding screens (not yet visible)
+
+**Bugfixes**
+- Remove duplicated GLAM components in current onboarding flow
 
 ## September 10, 2024
 **Process**
