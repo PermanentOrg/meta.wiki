@@ -1,4 +1,12 @@
 # 2024
+## September 19, 2024
+**Process**
+- Dependency upgrades in sftp-service, notification service
+- Improvements to new onboarding screens (not yet visible)
+
+**Bugfixes**
+- Fix issues with terraform config in stela
+
 ## September 13, 2024
 **Process**
 - Dependency upgrades in web-app
