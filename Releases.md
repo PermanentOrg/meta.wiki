@@ -1,4 +1,19 @@
 # 2024
+## October 3, 2024
+**Process**
+- Add Archivematica cleanup tests to CI checks in stela
+- Dependency upgrades in stela, notification-service, donations-firebase, sftp-service
+- Add API specification for global feature flag create, update, and read endpoints
+- Analytics events originating from the /event endpoint now always include emails
+
+**Bugfixes**
+- The web app no longer double counts storage increases for display purposes upon promo code redemption
+- Tags and other archive data now load correctly on non-MFA logins
+
+**New Features**
+- Descriptions now preserve whitespace as entered
+- Thumbnail CDN URLs will now be refreshed via cron ~1 month before they would expire.
+
 ## September 19, 2024
 **Process**
 - Dependency upgrades in sftp-service, notification service
