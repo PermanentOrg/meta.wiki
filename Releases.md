@@ -1,4 +1,14 @@
 # 2024
+## October 10, 2024
+**Process**
+- Dependency upgrades in upload-service, sftp-service, web-app
+- Add status check failure alerts to EC2 instances
+- Add additional mixpanel events
+
+**Bugfixes**
+- Fix "view on web" button in archive profile dialog
+- Fix archive profile photo / banner picker appearing below archive profile dialog
+
 ## October 3, 2024
 **Process**
 - Add Archivematica cleanup tests to CI checks in stela
