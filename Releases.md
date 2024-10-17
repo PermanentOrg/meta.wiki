@@ -1,4 +1,22 @@
 # 2024
+## October 17, 2024
+**Process**
+- Functional tests now create archives in a separate API call from account creation, rather than using the deprecated option to create account and archive at the same time
+- Github actions code in stela is now less repetitive
+donations-firebase now takes its Stripe keys from Github secrets upon deployment
+- Dependency updates in upload-service, sftp-service, and web-app
+- Improved test coverage in stela
+- Routine rotation of Stripe keys
+
+**New Features**
+- The term "tags" has been replaced with the term "keywords" in the web app
+- The profile "About" section now preserves linebreaks
+
+**Bugfixes**
+- The "create my archive for me" option in onboarding no longer creates two archives
+- Attempting MFA with an expired token now yields an error that says the token is expired, rather than incorrect
+
+
 ## October 10, 2024
 **Process**
 - Dependency upgrades in upload-service, sftp-service, web-app
