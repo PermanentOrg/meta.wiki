@@ -1,4 +1,16 @@
 # 2024
+## October 23, 2024
+**Process**
+- Dependency updates in donations-firebase, notification-service, permanent-sdk, sftp-service, and upload-service
+- Replace vagrant with docker for local development environments
+- Design adjustments for new onboarding screens (not yet visible)
+
+**New Features**
+- New design for sign in/sign up page on the web-app
+
+**Bugfixes**
+- Fix country drop down field in billing address form
+
 ## October 17, 2024
 **Process**
 - Functional tests now create archives in a separate API call from account creation, rather than using the deprecated option to create account and archive at the same time
