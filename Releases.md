@@ -1,4 +1,17 @@
 # 2024
+## October 29, 2024
+**Process**
+- Framework added to the web app to retrieve feature flag information
+- Dependency upgrades in upload-service and sftp-service
+
+**New Features**
+- An endpoint for admins to create feature flags now exists (internal feature)
+- An endpoint to retrieve feature flags now exists
+- Glam onboarding from share pages now include folder or file icons depending on what has been shared
+
+**Bugfixes**
+- The location picker can once again be closed
+
 ## October 23, 2024
 **Process**
 - Dependency updates in donations-firebase, notification-service, permanent-sdk, sftp-service, and upload-service
