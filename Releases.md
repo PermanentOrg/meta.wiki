@@ -1,4 +1,20 @@
 # 2024
+## November 12, 2024
+**Process**
+- Fix and adjust sqlfluff version in back-end
+- Dependency upgrades in upload-service, sftp-service, and back-end
+- Glam onboarding style adjustments (not user visible)
+- Feature flag fixes for retool app support
+
+**New Features**
+- Email opt-in on signup page
+- Delete feature flag admin endpoint
+
+**Bugfixes**
+- Fix bug where you can't open some public record links
+- Remove unnecessary session locks
+- Fix video processing in local environment
+
 ## October 29, 2024
 **Process**
 - Framework added to the web app to retrieve feature flag information
