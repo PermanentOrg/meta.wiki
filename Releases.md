@@ -1,4 +1,19 @@
 # 2024
+## November 21, 2024
+**Process**
+- Dependency updates in back-end, upload-service, sftp-service, donations-firebase
+- Endpoints that create shares have been updated to avoid N+1 database call scenarios
+
+**Bugfixes**
+- Dragging a folder into the public workspace to initiate a download works again
+- A session bug that threatened to break CSRF checking on certain API calls has been fixed
+- Downloading multiple files with the same name at the same time now works
+
+**New Features**
+- System emails are now sent from [no-reply@permanent.org](mailto:no-reply@permanent.org)
+- Design updates to the last screen in the onboarding flow
+- web-app now preferentially displays Archivematica-generated access copies, if they exist for a given record
+
 ## November 12, 2024
 **Process**
 - Fix and adjust sqlfluff version in back-end
