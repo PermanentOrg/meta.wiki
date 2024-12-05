@@ -1,4 +1,18 @@
 # 2024
+## December 5, 2024
+**Process**
+- Call v2 version of registerRecord in web-app
+- Fire SNS events from event endpoint
+- Fire events on creating a record
+- Adjustments to new (not yet visible) onboarding experience
+- Dependency upgrades for sftp-service, upload-service, and stela
+
+**Bugfixes**
+- Fix FamilySearch Import Modal
+
+**New Features**
+- Locations can now be set to null in Stela's record update endpoint
+
 ## November 21, 2024
 **Process**
 - Dependency updates in back-end, upload-service, sftp-service, donations-firebase
