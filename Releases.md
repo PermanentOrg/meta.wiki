@@ -1,4 +1,20 @@
 # 2024
+## December 12, 2024
+**Process**
+- Dependency updates in upload-service, notification-service, web-app, sftp-service
+- web-app's storybook previews are now available online
+- Designs for new share endpoints added to stela
+
+**Bugfixes**
+- New onboarding flow now picks up where the user left off if they navigate away mid-onboarding
+- Older dialogs deactivated in the new onboarding flow
+
+**New Features**
+- Search by tags in public archives
+- A loading spinner now displays while we process storage purchases
+- New icons in the new onboarding flow
+- New onboarding flow can now be activated by feature flag
+
 ## December 5, 2024
 **Process**
 - Call v2 version of registerRecord in web-app
