@@ -1,4 +1,10 @@
 # 2024
+## December 19, 2024
+**Process**
+- Update onboarding Storybook demo to account for feature flag an session changes
+- Include client in Stripe transaction descriptions
+- Dependency updates in upload-service, sftp-service
+
 ## December 12, 2024
 **Process**
 - Dependency updates in upload-service, notification-service, web-app, sftp-service
