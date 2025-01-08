@@ -1,3 +1,13 @@
+# 2025
+## January 8, 2025
+**Process**
+- Delete unused code from back-end: share functions, folder link task, archive number code, folder deletion flow
+- Refactor web-app's Github Actions workflows
+- Dependency updates in upload-service, sftp-service
+
+**Bugfixes**
+- Fix location picker background
+- Fix issues with folder deletion
 # 2024
 ## December 19, 2024
 **Process**
