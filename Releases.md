@@ -1,4 +1,24 @@
 # 2025
+## January 15, 2025
+**Process**
+- Delete unused code in back-end
+- Correct typo in event.action enum in the database
+- Dependency updates in sftp-service, upload-service
+- Break up test fixtures in stela, so they're decoupled across the controllers
+
+**New Features**
+- Added PATCH /folder endpoint in stela, which is capable of clearing date fields
+- Added explainer text to the archive search in the share modal
+- The strength of a user's password is now evaluated and displayed during sign up
+- (internal) Storybook designs can now be accessed at <env>.permanent.org/storybook
+
+**Bugfixes**
+- Fixed permissions bug in stela's PATCH /record endpoint
+- Fix a bug that prevented turning off MFA using phone numbers that include country codes
+- Fix a bug that broke search in public archives
+- Fix a race condition in PA number generation that caused some uploads to fail during large batch (e.g. SFTP) uploads
+- Add a temporary cleanup tool to fix corrupted data from the copied folder deletion bug we fixed last week.
+
 ## January 8, 2025
 **Process**
 - Delete unused code from back-end: share functions, folder link task, archive number code, folder deletion flow
