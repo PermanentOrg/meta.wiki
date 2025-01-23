@@ -1,4 +1,15 @@
 # 2025
+## January 23, 2025
+**Process**
+- Add database field to mark share URLs as unrestricted
+- Improve stela test coverage
+- Fix misleading Date types in stela
+- Format web-app code with Prettier
+- Dependency updates in back-end, sftp-service, upload-service
+
+**Bugfixes**
+- Fix public search thumbnail size
+- Fix extra archive accept in Glam onboarding
 ## January 15, 2025
 **Process**
 - Delete unused code in back-end
