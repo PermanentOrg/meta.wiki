@@ -1,4 +1,13 @@
 # 2025
+## January 28, 2025
+**Process**
+- Set up announcement banner for possible downtime due to FusionAuth database upgrades
+- Dependency upgrades in web-app, stela, sftp-service
+- Added more error logging in back-end
+
+**Bugfixes**
+- Updated login page now supports announcement banner
+
 ## January 23, 2025
 **Process**
 - Add database field to mark share URLs as unrestricted
