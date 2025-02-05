@@ -1,4 +1,22 @@
 # 2025
+## February 5, 2025
+**Process**
+- Dependency upgrades in sftp-service, stela, upload-service
+- Add SITE_URL env variable to stela
+
+**New Features**
+- Add POST share-links endpoint to stela
+- Support access to records via unlisted share token
+- Add links to New User Checklist
+
+**Bugfixes**
+- Stop expecting archiveNbrs to be made of digits in collision detection
+- Fix search bar clearing when selecting a share access role
+- Fix edge case bugs for Public Link generation
+- Fix tags on public search
+- Fix public search links
+- Fix missing back button in public archives
+
 ## January 28, 2025
 **Process**
 - Set up announcement banner for possible downtime due to FusionAuth database upgrades
