@@ -1,4 +1,11 @@
 # 2025
+## February 6, 2025
+**Process**
+- Add view_public_gallery to event_action enum in database
+
+**Bugfixes**
+- Fix a security vulnerability
+
 ## February 5, 2025
 **Process**
 - Dependency upgrades in sftp-service, stela, upload-service
