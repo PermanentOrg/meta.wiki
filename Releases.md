@@ -1,4 +1,14 @@
 # 2025
+## February 11, 2025
+**Process**
+- Dependency updates to sftp-service and upload-service
+- Add initial framework for V3 components to web-app
+- Legacy lab promotional image added to the sign in page
+
+**Bugfixes**
+- Codes are now properly verified when removing 2FA methods
+- Download names of records with numbers appended for disambiguation now try to use the same number present in the display name to better match the source filesystem
+
 ## February 6, 2025
 **Process**
 - Add view_public_gallery to event_action enum in database
