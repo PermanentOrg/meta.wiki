@@ -1,4 +1,22 @@
 # 2025
+## February 25, 2025
+**Process**
+- Dependency upgrades in upload-service, sftp-service, web-app
+- We now fire events when a record is updated
+- We now fire events if someone enters an incorrect storage code
+
+**Bugfixes**
+- Legacy lab promo link is now clickable
+- Files with numerical disambiguators appended to their names now use those same disambiguators in Permanent, if available
+- You can now press Enter to submit an MFA code, rather than clicking
+- Fix a security vulnerability related to invitations
+
+**New Features**
+- The storage dialog now has a link to the redeem storage tab on its main tab
+- Copy changes to the Redeem Storage Code tab
+- Reorder tabs in Archive Settings
+- stela now offers a GET /folders endpoint, which supports unlisted share access
+
 ## February 11, 2025
 **Process**
 - Dependency updates to sftp-service and upload-service
