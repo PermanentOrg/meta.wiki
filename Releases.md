@@ -1,4 +1,19 @@
 # 2025
+## March 4, 2025
+**Process**
+- Fire events on public gallery views
+- Dependency updates in upload-service, sftp-service
+- Update Github Actions runners in stela and back-end
+- Fire events when invitations are created with V2 requests
+
+**New Features**
+- Added V2 request support to /invite/byEmailAddress, /invite/inviteSend, and /invite/Share
+- Added GET /folders/{id}/children endpoint to return a folder's children
+
+**Bugfixes**
+- GET /folders will now return folders without a folder_size record in the database
+- V2 requests to /record/update now correctly update the record
+
 ## February 25, 2025
 **Process**
 - Dependency upgrades in upload-service, sftp-service, web-app
