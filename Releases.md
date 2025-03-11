@@ -1,4 +1,14 @@
 # 2025
+## March 11, 2025
+**Process**
+- Swap out Legacy Lab promo on sign in
+- Update sftp-service to Node 22
+- Dependency updates in stela, sftp-service, upload-service
+
+**New Featuers**
+- Add GET record/{id}/share-links endpoint
+- Add DELETE /share-links endpoint
+
 ## March 4, 2025
 **Process**
 - Fire events on public gallery views
