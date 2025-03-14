@@ -1,4 +1,26 @@
 # 2025
+## March 13, 2025
+**New Features**
+- Add GET /folder/{id}/share-links endpoint
+- Add GET /archive/{id}/folders/shared endpoint
+- Add createdAt and updatedAt fields to file objects returned by the stela (v2) API
+- Add failOnDuplicateName flags to folder/post and record/registerRecord endpoints
+- Add support for SFTP authentication to stela
+- In SFTP, distinguish between folders and records in a more efficient way
+- stela's queries to get folders and records are much faster now
+- sftp-service makes far fewer API calls, and thus is much faster now
+
+**Bugfixes**
+- Wrap text on description fields in the web app
+- Stop sending events when no one is logged in in the web-app
+- When GET folder/{id}/children is called, omit children they're not allowed to see, rather than erroring if such children exist
+- Ensure SFTP will fail if it erroneously tries to create a duplicate folder or record
+
+**Process**
+- Update sftp-service to Node 22
+- Dependency updates in web-app
+- Add stela domain to SFTP env vars
+
 ## March 11, 2025
 **Process**
 - Swap out Legacy Lab promo on sign in
