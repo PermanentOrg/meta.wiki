@@ -1,4 +1,9 @@
 # 2025
+## March 20, 2025
+**Process**
+- Call V2 endpoint when redeeming promo code
+- Dependency upgrades in stela, upload-service
+
 ## March 13, 2025
 **New Features**
 - Add GET /folder/{id}/share-links endpoint
