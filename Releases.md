@@ -1,4 +1,15 @@
 # 2025
+
+## March 27, 2025
+**Process**
+- Call V2 endpoints when inviting new users by email and updating records
+- Add invite codes for upcoming conferences
+- Remove unused code in back-end
+- Dependency updates in upload-service, sftp-service
+
+**Bugfixes**
+- Searching tags and custom metadata works again
+
 ## March 20, 2025
 **Process**
 - Call V2 endpoint when redeeming promo code
