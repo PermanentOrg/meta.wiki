@@ -1,5 +1,9 @@
 # 2025
 
+## March 31, 2025
+**Bugfixes**
+- Send dates to `record/update` endpoint correctly.
+
 ## March 27, 2025
 **Process**
 - Call V2 endpoints when inviting new users by email and updating records
