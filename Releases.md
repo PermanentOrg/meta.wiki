@@ -1,5 +1,19 @@
 # 2025
 
+## April 3, 2025
+**Process**
+- Optimize v2 GET folder and record queries
+- Add API designs for notification endpoints
+- Update the account space lambda to use file.size over record.size
+- Call V2 version of invite/share
+- Add support for passing arrays to Stela GET requests in web-app
+- Update FamilySearch authentication URL in testing environments
+- Update dependencies in sftp-service
+
+**Bugfixes**
+- Only return `NO_SUCH_FILE` if a resource truly wasn't found in SFTP
+- Retry on various 5xx errors in SFTP
+
 ## March 31, 2025
 **Bugfixes**
 - Send dates to `record/update` endpoint correctly.
