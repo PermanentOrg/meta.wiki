@@ -1,5 +1,16 @@
 # 2025
 
+## April 8, 2025
+**Process**
+- Clean up dependabot rules in upload-service
+- Use archivematica-generated thumbnails in social previews when available
+- Add admin endpoint to backfill the storage ledger for former nonprofit archives
+- Updated EKS clusters
+- Dependency updates in stela and upload-service
+
+**Bugfixes**
+- Account space update lambda will no longer fail when records have multiple files
+
 ## April 3, 2025
 **Process**
 - Optimize v2 GET folder and record queries
