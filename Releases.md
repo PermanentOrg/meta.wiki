@@ -1,5 +1,19 @@
 # 2025
 
+## April 17, 2025
+**Process**
+- Dependency updates to sftp-service, upload-service
+- Drop unused database tables
+- Update upload-service to Node 22
+- Add Node 22 to our deployed infrastructure
+- Make account.defaultarchiveid, folder.archivenbr, folder.locnid and email.accountid foreign keys in the database
+- Update stela tests to account for folder.locnid being a foreign key
+- Drop a redundant DB index on folder.archivenbr
+- Refactor stela docs, and commit the docs HTML so it can be served via Github Pages
+
+**New Features**
+- Added invite codes for Marmia and the National End-of-Life Doula Alliance
+
 ## April 8, 2025
 **Process**
 - Clean up dependabot rules in upload-service
