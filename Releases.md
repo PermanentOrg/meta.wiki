@@ -1,5 +1,18 @@
 # 2025
 
+## April 24, 2025
+**Process**
+- Add a FontAwesome key argument to web-app's docker file
+- Remove redundant node/types dependency in stela
+- Dependency updates in stela
+- Deadline text removed from signup/signin page
+- Add a .editorconfig file to stela
+- Add more dependabot coverage to stela
+
+**New Features**
+- web-app can create unlisted share links (this is still behind a feature flag)
+- calls to /inviteSend will now generate analytics events
+
 ## April 17, 2025
 **Process**
 - Dependency updates to sftp-service, upload-service
