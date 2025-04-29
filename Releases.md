@@ -1,5 +1,11 @@
 # 2025
 
+## April 29, 2025
+**Process**
+- Dependency updates in stela, sftp-service, upload-service, infrastructure
+- Stop installing unnecessary global packages on our EC2 instances
+- Stop sending unnecessary PII into Mixpanel
+
 ## April 24, 2025
 **Process**
 - Add a FontAwesome key argument to web-app's docker file
