@@ -1,5 +1,24 @@
 # 2025
 
+## May 7, 2025
+**Process**
+- Remove some unneeded files from stela
+- Update nodesource installation for EC2 instances
+- Dependency updates in infrastructure, stela, upload-service, notification-service
+- web-app now uses stela to get records and folder contents
+
+**New Features**
+- stela's GET /records endpoint now includes record locations in its responses
+- stela's GET /records and GET /folders endpoints now include more detail about the archives the records and folders are in
+- stela's GET /records and GET /folders endpoints now include information about the share link used to access those items, if they are accessed via share link
+
+**Bugfixes**
+- Location updates on records now work correctly
+- account space lambda now ignores uploads to nonprofit archives
+- Web app no longer includes an irrelevant "Original Format" field for folders
+- Remove a redundant, improperly handled error type from sftp-service
+- Long folder names now wrap in the breadcrumbs on the public view of archives
+
 ## April 29, 2025
 **Process**
 - Dependency updates in stela, sftp-service, upload-service, infrastructure
