@@ -1,5 +1,26 @@
 # 2025
 
+## May 15, 2025
+**Bugfixes**
+- SFTP now throws the correct error in certain cases where the archive it's trying to access doesn't exist
+- SFTP now correctly uses PermissionDeniedErrors in some cases where it formerly used InvalidOperationForPath errors
+- SFTP now handles requests to close directory handles correctly
+- SFTP now returns NO_SUCH_FILE rather than a generic FAILURE when asked to open a directory or file that doesn't exist
+- SFTP now returns NO_SUCH_FILE and PERMISSION_DENIED errors as appropriate from MKDIR operations, rather than always returning a generic FAILURE
+- Tags now display correctly and can be updated in the web app again
+- PDFs and images display correctly again in the web app
+- SFTP now consistently returns PERMISSION_DENIED codes when it gets corresponding errors from the Permanent API
+- Failing email verification no longer navigates the user to phone number verification in the web app
+- File controls now display greyed-out in the web app when no relevant item is selected, rather than being hidden altogether
+- Location metadata displays correctly in the web app again
+- SFTP now returns OP_UNSUPPORTED for unsupported operations rather than a generic FAILURE
+
+**Process**
+- Use more specific and consistent variable names related to the Permanent filesystem in SFTP
+- Rename SFTP's OperationNotAllowedError to PermissionDeniedError
+- Checks for path validity in SFTP are now more robust
+- Dependency updates to sftp-service, notification-service, upload-service
+
 ## May 7, 2025
 **Process**
 - Remove some unneeded files from stela
