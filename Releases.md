@@ -1,5 +1,10 @@
 # 2025
 
+## May 16, 2025
+**Bugfixes**
+- Revert adoption of v2 GET /records endpoint and of v2 requests to /folder/getWithChildren in the web app
+- SFTP now correctly returns not found errors when API calls to stela fail to find the requested resource
+
 ## May 15, 2025
 **Bugfixes**
 - SFTP now throws the correct error in certain cases where the archive it's trying to access doesn't exist
