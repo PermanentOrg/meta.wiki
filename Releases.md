@@ -1,5 +1,12 @@
 # 2025
 
+## May 20, 2025
+**Process**
+- Dependency updates to sftp-service, notification-service, upload-service, donations-firebase
+
+**New Features**
+- Added a cron to keep file URLs from expiring (so GET endpoints don't always have to check and update expired ones)
+
 ## May 16, 2025
 **Bugfixes**
 - Revert adoption of v2 GET /records endpoint and of v2 requests to /folder/getWithChildren in the web app
