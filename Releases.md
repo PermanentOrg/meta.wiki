@@ -1,5 +1,9 @@
 # 2025
 
+## May 22, 2025
+**Process**
+- Add extra taskrunners to clear queue backlog
+
 ## May 20, 2025
 **Process**
 - Dependency updates to sftp-service, notification-service, upload-service, donations-firebase
