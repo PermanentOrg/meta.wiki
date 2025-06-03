@@ -1,5 +1,17 @@
 # 2025
 
+## June 3, 2025
+**Process**
+- Update the github actions runner for donations-firebase
+- Dependency updates to donations-firebase, sftp-service, notification-service, upload-service
+
+**Bugfixes**
+- stela now returns 429 if it runs into a rate limit from FusionAuth
+
+**New Features**
+- Captcha styling now matches glam login page
+- SFTP now retries on receiving a rate limit error, and retries over a longer period of time
+
 ## May 22, 2025
 **Process**
 - Add extra taskrunners to clear queue backlog
