@@ -1,5 +1,9 @@
 # 2025
 
+## June 5, 2025
+**Bugfixes**
+- Correctly propagate 429 errors from FusionAuth in the stela API
+
 ## June 3, 2025
 **Process**
 - Update the github actions runner for donations-firebase
