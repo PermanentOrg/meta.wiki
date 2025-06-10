@@ -1,5 +1,12 @@
 # 2025
 
+## June 10, 2025
+**Process**
+- Dependency updates to upload-service, notification-service
+
+**Bugfixes**
+- stela should no longer be rate-limited by fusionauth during SFTP uploads
+
 ## June 5, 2025
 **Bugfixes**
 - Correctly propagate 429 errors from FusionAuth in the stela API
