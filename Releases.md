@@ -1,5 +1,15 @@
 # 2025
 
+## June 13, 2025
+**Process**
+- Add timeouts and more threads to PHP-fpm configuration, to make deadlocks less likely
+- Turn on more PHP-fpm logging so we can determine why deadlocks happen if they do
+- Add a health check endpoint to the PHP API
+- Return to using 2 task runners in staging
+
+**Bugfixes**
+- Correctly handle payer accounts when checking whether sufficient storage is available for a multi-part upload.
+
 ## June 10, 2025
 **Process**
 - Dependency updates to upload-service, notification-service
