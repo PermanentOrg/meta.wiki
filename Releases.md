@@ -1,5 +1,17 @@
 # 2025
 
+## June 17, 2025
+**Process**
+- Dependency updates in upload-service, web-app, sftp-service, and stela
+- stela's record and folder endpoints no longer include the shareLink field in their responses, because it was neither used nor useful.
+
+**Bugfixes**
+- /registerRecord no longers triggers Archivematica processing synchronously, so Archivematica outages will no longer affect the PHP API's performance
+
+**New Features**
+- share links returned by the stela API now have a creatorAccount field
+- GET /share-link can now be called without being logged in (because some shares can be viewed without being logged in)
+
 ## June 13, 2025
 **Process**
 - Add timeouts and more threads to PHP-fpm configuration, to make deadlocks less likely
