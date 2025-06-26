@@ -1,4 +1,12 @@
 # 2025
+## June 26, 2025
+**Process**
+- CI fix for missing packages in stela.
+- Dependency updates in stela.
+
+**Bugfixes**
+- General fix when validating properties in back-end; they can now contain a value of 0.
+- Fix to v2 upload api endpoint permission checks.
 
 ## June 17, 2025
 **Process**
