@@ -1,4 +1,19 @@
 # 2025
+## July 2, 2025
+**Process**
+- Dependency updates in stela, upload-service, sftp-service
+- Deactivate the broken cron for hard deleting records
+- Stop unnecessarily pinning the npm version in stela build containers
+- Add Prettier formatting to upload-service
+
+**Bugfixes**
+- Hyperlinks in description fields are clickable again
+- Uploading to the public workspace now correctly marks the archive as having public content
+
+**New Features**
+- Archivematica processing is now triggered asynchronously through stela
+- Uploading 0-byte files is now allowed
+
 ## June 26, 2025
 **Process**
 - CI fix for missing packages in stela.
