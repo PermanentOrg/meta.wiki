@@ -1,4 +1,16 @@
 # 2025
+## July 10, 2025
+**Process**
+- Dependency updates in stela, upload-service, sftp-service, notification-service, web-app
+Code analysis and quality control updates to stela, upload-service, sftp-service, notification-service, web-app
+- stela now uses native fetch
+
+**Bugfixes**
+- Uploads can be 0-byte sized even if they are created as multipart uploads.
+
+**New Features**
+None
+
 ## July 2, 2025
 **Process**
 - Dependency updates in stela, upload-service, sftp-service
