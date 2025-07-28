@@ -13,10 +13,10 @@
 - Update to Angular 18
 
 **Bugfixes**
-Stop erroring on large uploads
-Fix upload-to-shared-folder bug
-Disable "verify phone number" when no phone number is given
-Mark "publish" action complete on checklist when someone uploads directly to their public workspace
+- Stop erroring on large uploads
+- Fix upload-to-shared-folder bug
+- Disable "verify phone number" when no phone number is given
+- Mark "publish" action complete on checklist when someone uploads directly to their public workspace
 
 ## July 10, 2025
 **Process**
