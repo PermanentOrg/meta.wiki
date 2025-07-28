@@ -1,4 +1,23 @@
 # 2025
+## July 24, 2025
+
+**Process**
+- Dependency updates for stela, sftp-service, notification-service, upload-service
+- Supply FontAwesome token correctly in web-app
+- Archivematica: Add index on Jobs table
+- Improve stela linting
+- Fix stela build
+- Log thumbnail errors in stela
+- Update Storybook
+- Archivematica: Remove unnecessary rclone call
+- Update to Angular 18
+
+**Bugfixes**
+Stop erroring on large uploads
+Fix upload-to-shared-folder bug
+Disable "verify phone number" when no phone number is given
+Mark "publish" action complete on checklist when someone uploads directly to their public workspace
+
 ## July 10, 2025
 **Process**
 - Dependency updates in stela, upload-service, sftp-service, notification-service, web-app
