@@ -1,4 +1,16 @@
 # 2025
+## July 29, 2025
+
+**Process**
+- Update the web app to Angular 18
+- /share/requestShareAccess now supports V2 requests
+- dependency updates to notification-service, upload-service, donations-firebase, and stela
+
+**Bugfixes**
+- web app no longer displays an error on successful uploads of large files
+- web app now disables phone number verification when an account has no phone number
+- Uploads to shared folders are working again
+
 ## July 24, 2025
 
 **Process**
