@@ -1,4 +1,12 @@
 # 2025
+## August 6, 2025
+**Process**
+- Add debug certificate for Android deeplinks
+- Fix image builds
+- Reduce size of taskrunner volumes
+- Upgrade to Angular 19 and move to eslint 9
+- Reduce number of taskrunners
+
 ## July 29, 2025
 
 **Process**
