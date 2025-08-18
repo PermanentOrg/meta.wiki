@@ -1,4 +1,13 @@
 # 2025
+## August 618 2025
+**Process**
+- Dependency upgrades
+- Rotated mailchimp keys
+
+**Fixes**
+- Timeline navigation interface bugfixes
+- Large file upload bugfixes
+
 ## August 6, 2025
 **Process**
 - Add debug certificate for Android deeplinks
