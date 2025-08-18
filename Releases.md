@@ -1,5 +1,5 @@
 # 2025
-## August 618 2025
+## August 18 2025
 **Process**
 - Dependency upgrades
 - Rotated mailchimp keys
