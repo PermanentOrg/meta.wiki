@@ -1,4 +1,12 @@
 # 2025
+## August 21, 2025
+**Process**
+- Dependency updates to stela, notification-service, sftp-service, upload-service
+- Dependency updates to web-app (including upgrade to Angular 20)
+
+**Bugfixes**
+- cloudPath is now set correctly in the database for copied files
+
 ## August 18 2025
 **Process**
 - Dependency upgrades
