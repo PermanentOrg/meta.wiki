@@ -1,4 +1,12 @@
 # 2025
+## August 29, 2025
+**Process**
+- Dependency updates to stela, notification-service, sftp-service, upload-service, and web-app
+- Modification of account settings section labels on web-app
+
+**Bugfixes**
+- cloudPath is now set correctly in the database for copied files
+
 ## August 21, 2025
 **Process**
 - Dependency updates to stela, notification-service, sftp-service, upload-service
