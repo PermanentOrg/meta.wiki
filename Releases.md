@@ -1,4 +1,8 @@
 # 2025
+## September 1, 2025
+**Fixes**
+- Donation processing properly resolves
+
 ## August 29, 2025
 **Process**
 - Dependency updates to stela, notification-service, sftp-service, upload-service, and web-app
