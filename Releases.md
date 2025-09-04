@@ -1,4 +1,17 @@
 # 2025
+
+## September 4, 2025
+**Process**
+- Remove unneeded web-app and stela dependencies
+- Update sftp-service, stela, upload-service, web-app dependencies
+- Ignore specific revisions for git blame on web-app
+- Remove deprecated build flag for web-app
+- Add missing back-end constant
+- Documentation updates
+
+**Bugfixes**
+- Remove persistent spinner on account settings modal
+
 ## September 1, 2025
 **Fixes**
 - Donation processing properly resolves
