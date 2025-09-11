@@ -1,5 +1,9 @@
 # 2025
 
+## September 11, 2025
+**Process**
+- Dependency upgrades in web-app, sftp-service, notification-service, sftp-service, upload-service, and stela
+
 ## September 4, 2025
 **Process**
 - Remove unneeded web-app and stela dependencies
