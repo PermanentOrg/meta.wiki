@@ -1,5 +1,12 @@
 # 2025
 
+## September 18, 2025
+**Process**
+- Donations-firebase upgrade to Node 22
+- Dependency updates for stela, web-app, upload-service, notifications-service, sftp-service
+- Update openseadragon (this means image viewing will no longer work in IE 11)
+- Update Archivematica and stela deployment pipelines
+
 ## September 11, 2025
 **Process**
 - Dependency upgrades in web-app, sftp-service, notification-service, sftp-service, upload-service, and stela
