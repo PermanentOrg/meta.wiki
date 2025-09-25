@@ -1,5 +1,10 @@
 # 2025
 
+## September 25, 2025
+**Process**
+- Dependency updates in sftp-service, upload-service, notification-service, stela, web-app
+- Remove unnecessary dependencies from web-app
+
 ## September 18, 2025
 **Process**
 - Donations-firebase upgrade to Node 22
