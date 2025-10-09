@@ -1,5 +1,17 @@
 # 2025
 
+## October 9, 2025
+**Process**
+- Dependency updates to web-app, sftp-service, notification-service, upload-service, stela
+- Use new stela endpoint for folder access in web-app
+- Remove dotenv from notification-service
+- Update AMIs used for stela's EKS nodes
+- access.folder_linkid is now a foreign key
+
+**Bugfixes**
+- Thumbnails for public folders are once again displayed correctly
+- Updating a phone number now makes the new phone number unverified, regardless of the previous phone number's verification status
+
 ## September 25, 2025
 **Process**
 - Dependency updates in sftp-service, upload-service, notification-service, stela, web-app
