@@ -13,7 +13,7 @@
 - Fix stale thumbnails in right side "details" view
 
 **Features:**
-- Show preview for unlisted shares (we aren't creating unlisted shares yet, so this won't be visible, but it's still exciting!)
+- Show preview for unlisted shares (not yet being created in the UI)
 - Show unlisted shares view for users without an account
 
 ## October 9, 2025
