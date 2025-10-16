@@ -1,5 +1,21 @@
 # 2025
 
+## October 16, 2025
+**Process:**
+- Update AMIs for Archivematica Kubernetes
+- Web-app linting rules
+- Dependency updates for stela, upload-service, notification-service, sftp-service,
+- Update to Node 24 everywhere (Except on lambdas)
+
+**Bug fixes:**
+- Fix the modal for choosing an archive to accept a share
+- Fix "skip" buttons on onboarding
+- Fix stale thumbnails in right side "details" view
+
+**Features:**
+- Show preview for unlisted shares (we aren't creating unlisted shares yet, so this won't be visible, but it's still exciting!)
+- Show unlisted shares view for users without an account
+
 ## October 9, 2025
 **Process**
 - Dependency updates to web-app, sftp-service, notification-service, upload-service, stela
