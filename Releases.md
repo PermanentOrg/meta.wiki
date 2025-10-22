@@ -1,5 +1,17 @@
 # 2025
 
+## October 21, 2025
+**Process**
+- Dependency updates to web-app, upload-service, donations-firebase, stela, notification-service, sftp-service
+- Increase some volume sizes for the dev Archivematica instance
+
+**Bugfixes**
+- GET /record now returns the records in the order requested, fixing a bug in web-app that mismatched thumbnails to files. This ordering behavior should not be relied upon in the future
+- Copied files are no longer assigned the 256-wide thumbnails of the file they were copied from
+
+**New Features**
+- Added a GET /archives endpoint supporting search by archive names; for admin users this surfaces owner contact information for public archives
+
 ## October 16, 2025
 **Process:**
 - Update AMIs for Archivematica Kubernetes
