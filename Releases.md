@@ -1,5 +1,12 @@
 # 2025
 
+## October 28, 2025
+**Process**
+- Dependency updates in web-app, upload-service, sftp, stela, notification-service
+
+**Bugfixes**
+- Move and copy modals in the web-app appear as expected again
+
 ## October 21, 2025
 **Process**
 - Dependency updates to web-app, upload-service, donations-firebase, stela, notification-service, sftp-service
