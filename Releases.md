@@ -1,5 +1,21 @@
 # 2025
 
+## November 13, 2025
+**Process**
+- Enable auto-merge for dependabot PRs on notification-service, stela, upload-service, web-app
+- Dependency updates for web-app, notification-service, upload-service, stela
+- New web-app linting rules
+- Change database container name in stela tests
+- Add dependabot for back-end
+
+**Bug fixes**
+- Fix CI name for back-end
+- Increase PHP memory limit for opening large folders
+
+**New features**
+- Run Archivematica on copied files (not just new uploads)
+- Create/edit/delete share links (hidden behind a feature flag on higher environments)
+
 ## October 28, 2025
 **Process**
 - Dependency updates in web-app, upload-service, sftp, stela, notification-service
