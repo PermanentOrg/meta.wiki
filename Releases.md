@@ -1,5 +1,18 @@
 # 2025
 
+## November 18, 2025
+**New Features**
+- New share page now supports exploring nested folders (this remains behind a feature flag)
+- The record table now has a column to store time data with varying precision (using the Library of Congress EDTF). This data is not yet surfaced in any UI
+- Embedded metadata extracted from image files by Archivematica is now used to populate record metadata fields
+
+**Process**
+- Dependency updates to web-app, stela, sftp, donations-firebase, back-end, notification-service, upload-service
+- functional tests now use the most up-to-date API calls for creating records
+
+**Bugfixes**
+- Breadcrumbs now work correctly in the share workspace when the user is also a member of the archive where the shared folder lives
+
 ## November 13, 2025
 **Process**
 - Enable auto-merge for dependabot PRs on notification-service, stela, upload-service, web-app
