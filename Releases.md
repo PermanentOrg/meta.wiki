@@ -1,5 +1,14 @@
 # 2025
 
+## November 25, 2025
+**Bugfixes**
+Only refund storage with a ledger entry
+Optimize Archivematica dashboard queries
+Fix flaky prod DNS with EKS add-ons
+**Process**
+Fix flaky test in web-app
+Dependency updates for web-app, donations-firebase, notification-service, sftp-service, stela, upload-service
+
 ## November 18, 2025
 **New Features**
 - New share page now supports exploring nested folders (this remains behind a feature flag)
