@@ -1,4 +1,16 @@
 # 2025
+## December 4, 2025
+**Process**
+- Dependabot cadence adjustments in web-app
+- Dependency updates in web-app, sftp-service, stela, notification-service, upload-service, donations-firebase
+
+**New Features**
+- We now add metadata extracted by Archivematica to video records
+
+**Bugfixes**
+- sftp-service builds again after reverting an incompatible update to the uuid package
+- Sticky footer no longer disappears upon interaction with the share page
+- Public link to records work again
 
 ## November 25, 2025
 **Bugfixes**
