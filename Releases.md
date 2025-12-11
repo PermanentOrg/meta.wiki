@@ -1,4 +1,17 @@
 # 2025
+
+## December 11, 2025
+**Bugfixes**
+- Fix editing metadata on shared records
+
+**Process**
+- Dependency updates: upload-service, stela, sftp-service, notification-service
+- Run dependabot less frequently
+- Move dev app server location (for WPEngine move)
+
+**New features**
+- Add "description" to PATCH for records (for bulk edit via CSV)
+
 ## December 4, 2025
 **Process**
 - Dependabot cadence adjustments in web-app
