@@ -1,3 +1,48 @@
+# 2026
+
+## January 15, 2026
+**Process**
+- Remove jest from web-app (it was unused)
+- Remove VSCode-specific configuration from web-app version control
+- Remove invalid Angular commands from templates in web-app
+- Update Storybook in web-app
+- Add a NOT NULL constraint to record.downloadName and folder.downloadName
+- web-app tests now use ng-mock
+- web-app's index.html has been refactored to be more DRY and not directly include vendor code
+- Update EC2 instances to Debian 13
+
+**Bugfixes**
+- notifications-service no longer crashes on startup due to missing migration files
+- Clicking the archive icon on a share link page now correctly opens that archive
+- Unlisted shares of records now correctly show the record's thumbnail
+- Unlisted share pages for records now correctly show the "My Archive" icon and button if the viewer is logged in
+- Web app now correctly displays negative storage amounts in transaction history
+
+## January 8, 2026
+**Process**
+- Change the dev app URL for compatibility with WPEngine
+- Turn off dependabot for donations-firebase (because we intend to move this functionality to stela soon)
+- web app correctly uploads its sourcemaps to Sentry again (internal bug fix)
+- Archivematica deploys now work more smoothly when recovering from broken states
+- Cloudwatch now monitors our Archivematica instances to make sure their pods are running
+- Dependency updates in back-end, web-app, upload-service, notification-service, sftp-service, stela
+- Added some unit tests for sftp-service
+- Streamlined CI workflows in sftp-service
+- Enabled codecov in sftp-service
+- Increased the disk space available to the Archivematica EKS cluster's nodes in hopes of preventing kubelet crashes
+- Update Kubernetes for stela and Archivematica
+- Update stela deploy process to make adding new services easier
+- Update Archivematica to 1.18 (and Archivematica's storage service to 0.24)
+
+**Bugfixes**
+- web app now falls back to standard user authentication when viewing share links with greater restriction levels than "unlisted"
+- Tags now appear correctly in the sidebar when viewing a shared item
+- When inviting a member to an archive, clicking the role assigned to the new member now correctly opens a dropdown to edit the role
+
+**New Features**
+- .wacz files are now recognized as web archive files by the Permanent application
+- Add internal admin endpoint now exists to make storage corrections to user accounts
+
 # 2025
 
 ## December 11, 2025
