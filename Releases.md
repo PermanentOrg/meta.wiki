@@ -1,5 +1,20 @@
 # 2026
 
+## January 29, 2026
+**Process**
+- Update Node version for lambdas
+- Update root folder thumbnails synchronously
+- Use the same icons everywhere
+- Update lodash
+- Prevent Archivematica images from expiring
+- Pluralize records route
+- Docs fix for storage adjustment
+- Run web-app build during CI to prevent silent failures
+
+**New features**
+- Add web archive support (still behind a feature flag)
+- Add EDTF fields to database
+
 ## January 15, 2026
 **Process**
 - Remove jest from web-app (it was unused)
