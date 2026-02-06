@@ -1,5 +1,30 @@
 # 2026
 
+## February 5/6, 2026
+**Process**
+- Dependency updates in notification-service, sftp-service, stela, upload-service, web-app
+- Update web-app to Angular 21
+- Use npm's bootstrap in web-app
+- Add root level test, lint, etc. commands to stela
+- Add documentation for LLMs helping us work on stela
+- Use jest to handle database setup/teardown in stela tests
+- Run more CI processes in parallel in stela
+- Remove web-app's vendor directory
+- Add Cecilia's SSH key to EC2 instances
+- Reorganize Dockerfiles in stela
+- Use GET /folders/{id}/children to get folder contents
+- Make SQL formatting more consistent in stela
+
+**New Features**
+- Add a v2 endpoint for getting a single record (GET /records/{id})
+- Add EDTF time metadata to folder endpoints
+- Add a column representing the lower bound of EDTF time data to record and folder tables to support sorting
+
+**Bugfixes**
+- Prevent stela images from expiring too early in ECR
+- Increase volume size for dev archivematica so it doesn't run out of space
+- Fix archive switching from share links
+
 ## January 29, 2026
 **Process**
 - Update Node version for lambdas
