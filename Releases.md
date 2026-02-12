@@ -1,5 +1,13 @@
 # 2026
 
+## February 12, 2026
+**Process**
+- Dependency updates: upload service, web-app, notification-service, back-end, stela
+
+**New features**
+- Add milestonesortorder to archive table
+- Use first page for all PDF thumbnails (not just PDFA)
+
 ## February 5/6, 2026
 **Process**
 - Dependency updates in notification-service, sftp-service, stela, upload-service, web-app
