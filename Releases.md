@@ -1,5 +1,26 @@
 # 2026
 
+## February 18. 2026
+**New features**
+- sort by EDTF when available (backend)
+- creating account from restricted share link completes share
+- Get archive list for a given account in stela
+- Add size 256 thumbnails to record API responses
+- Trigger Archivematica from local
+- Allow filtering records by archive id
+- Add editing archives in stela
+- Sort by edtf field by default, fall back to existing display time field
+
+**Process**
+- Dependency updates for upload-service, web-app, notification-service
+- Rotate Internet Archive key (fix that integration)
+- Don't let latest Ubuntu use features that our lambdas can't support
+- stela: Run tests in parallel with other CI
+- Dependency updates: stela
+- Reorganize Dockerfiles
+- Improve documentation for certain env vars
+- Skip old processing pipeline for certain files so we can test Archivematica metadata extraction
+
 ## February 12, 2026
 **Process**
 - Dependency updates: upload service, web-app, notification-service, back-end, stela
