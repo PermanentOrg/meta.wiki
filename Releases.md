@@ -1,5 +1,14 @@
 # 2026
 
+## February 26, 2026
+**Bugfixes**
+- Fix a bug in Archivematica that was swallowing error logs
+- web-app now refreshes in the expected situations (e.g. record deletion, record movement)
+
+**Process**
+- web-app now uses GET /v2/share-links to retrieve share links
+- Dependency updates in sftp-service, stela, notification-service, upload-service, web-app
+
 ## February 18. 2026
 **New features**
 - sort by EDTF when available (backend)
