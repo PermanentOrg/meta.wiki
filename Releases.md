@@ -1,5 +1,14 @@
 # 2026
 
+## February 27, 2026
+**Bugfixes**
+- Fix CSRF mismatch that blocked FamilySearch imports
+- Fix FamilySearch logo
+- Fix archive switcher spinning
+
+**Process**
+- Update web-app and sftp-service dependencies
+
 ## February 26, 2026
 **Bugfixes**
 - Fix a bug in Archivematica that was swallowing error logs
