@@ -1,5 +1,27 @@
 # 2026
 
+## March 12, 2026
+
+**Process**
+- Add Stripe customerid to our database (in service of closing donations-firebase)
+- Stop claiming pledges
+- Stela lambda documentation improvements
+- Dependency updates: back-end, infrastructure, notification-service, sftp-service, stela, upload-service, web-app
+- Increase shutdown timeout for Archivematica's MCP client
+- Treat empty strings in optional metadata fields as undefined
+- Make upload service use empty string for files in processing
+- Fix stela "hotloading" for local dev
+- Rename EDTF field to displayTime everywhere
+- Consistify thumbnails in web-app
+
+**Bugfixes**
+- Fix processing for certain failing tiffs (revert to Ubuntu 22)
+
+**New features**
+- Add storage purchases endpoint to stela (not exactly new, but moved here)
+- Autocreate QA instructions on web-app PRs
+- Return milestone sort order from API
+
 ## February 27, 2026
 **Bugfixes**
 - Fix CSRF mismatch that blocked FamilySearch imports
