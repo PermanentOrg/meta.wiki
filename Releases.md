@@ -1,5 +1,25 @@
 # 2026
 
+## March 19, 2026
+
+**Process**
+- A pathway now exists for PHP task-runners to call stela endpoints
+- Dependency updates in stela, web-app, notification-service
+- Run 10 MCP clients on Archivematica deployments, rather than 4
+
+**Bugfixes**
+- POST /events now gracefully handles the situation where the caller IP passed in the headers is not an IP address
+- POST /events no longer returns a 400 error if the optional user agent field is an empty string
+- Claim pledge endpoints are now idempotent
+- record.create events generated from FamilySearch imports no longer fail to send
+- Archivematica processing on copied files now starts after both the record and the original file have been copied
+- Archivematica now processes the copied file when a file is copied, rather than reprocessing the original
+- Copied original files are now all created in the originals directory in S3, regardless of where the file they're a copy of resides
+- Hot reloading is now turned off in Archivematica deployments
+
+**New Features**
+- It is now possible to re-import an already imported family member from FamilySearch
+
 ## March 12, 2026
 
 **Process**
