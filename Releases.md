@@ -1,5 +1,20 @@
 # 2026
 
+## April 2, 2026
+
+**Process**
+- Move staging to app.staging
+- Dependency updates for back-end, notification-service, sftp-service, stela, upload-service, web-app
+- Stela documentation and env template updates
+
+**Bugfixes**
+- Clear onboarding storage upon completion
+
+**New features**
+- Add EDTF date parsing service (not user visible yet)
+- Add storage purchase webhook to stela (not called yet)
+- Use new record PATCH endpoint from web-app (not user visible yet)
+
 ## March 19, 2026
 
 **Process**
