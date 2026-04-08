@@ -1,5 +1,20 @@
 # 2026
 
+## April 7, 2026
+
+**Process**
+- Dependency updates in stela, sftp-service, notification-service, web-app, upload-service
+- Errors from lambdas are now logged in Sentry
+- Increase the number of worker threads available to the Archivematica MCP server (this should make Archivematica processing faster)
+- Avoid over-caching in sftp-service CI processes
+- Handle validation errors in middleware in stela
+
+**New Features**
+- /records and /folders responses now include pending shares (for callers with sufficient permissions)
+
+**Bugfixes**
+- The custom metadata ⋯ menu has been restored
+
 ## April 2, 2026
 
 **Process**
