@@ -1,5 +1,21 @@
 # 2026
 
+## April 24, 2026
+
+**Process**
+- Add NewRelic monitoring to our kubernetes clusters
+- Dependency updates in web-app, notifications-service, stela
+- Add more nodes to the stela test cluster
+- Add an is_sent column to our events table
+- Fix an issue with deploys caused by our new Lambda subnets
+- Fix an issue with deploys caused by updates to the Cloudwatch plugins for an EKS cluster
+- Remove the onboarding feature flag
+
+
+**Bugfixes**
+- Moving a folder will now only throw cyclic move errors when the move operation would actually create a cycle
+- Fix a permissions bug on folder move operations
+
 ## April 7, 2026
 
 **Process**
