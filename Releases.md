@@ -1,5 +1,20 @@
 # 2026
 
+## April 30, 2026
+
+**Process**
+- Dependency updates: notification-service, stela, web-app
+- Point top left logo to new marketing site location
+- Add unique constraint to new archivenbrs
+- Update login screen image and text
+- Add new database function to allow us to create archivenbrs with pure SQL (increment_base36)
+- Add files as a possible entity type for events
+- Fix location of the app for SFTP
+
+**New features**
+- Pass more specific EDTF errors from backend
+- Add new IPTC location fields to database (without removing old fields)
+
 ## April 24, 2026
 
 **Process**
