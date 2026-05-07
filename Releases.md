@@ -1,5 +1,26 @@
 # 2026
 
+## May 7, 2026
+
+**Process**
+- Dependency updates in stela, sftp-service, upload-service, notification-service, web-app
+- Switch from jest to vitest in sftp-service
+- web-app now uses stela's PATCH /folders endpoint for EDTF date updates
+- sftp-service now uses node's build-in fetch rather than the node-fetch package.
+- sftp-service now uses ESM modules instead of CommonJS
+- On staging, Archivematica's sharedDirectory volume is now larger
+- sftp-service's dependabot will once again update the uuid package to new major versions
+
+**Bugfixes**
+- Thumbnails on restricted share records are once again hidden from those without access to the share
+
+**New Features**
+- event sends are now automatically retried
+- records and folders returned from stela endpoints with pending shares now include the name of the invited person in the pending share object
+- Users can now decide whether archive milestones are presented in chronological or reverse chronological order
+- web-app now shows more informative errors for invalid date/time inputs on record and folder metadata
+- stela endpoints returning records and folders now include new location metadata fields
+
 ## April 30, 2026
 
 **Process**
