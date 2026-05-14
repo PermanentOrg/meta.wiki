@@ -1,5 +1,18 @@
 # 2026
 
+## Mary 14, 2026
+
+**Process**
+- Dependency updates: notification-service, sftp-service, stela, upload-service, web-app
+- Add event sending cronjob to local environment
+
+**Bugfixes**
+- Make the record PATCH call correctly return the updated record
+- Invitation fixes: correct revocation access check and send an email when resending an invitation to a shared item
+- Remove drag when scrolling web-app
+- Make recipient email addresses for gifts case-insensitive - fixes bug where a user wouldn't receive a gift if the sender used different casing for their email address than we had stored
+- Identify access copy filetypes better and only create them when necessary
+
 ## May 7, 2026
 
 **Process**
