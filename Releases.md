@@ -1,6 +1,6 @@
 # 2026
 
-## Mary 14, 2026
+## May 14, 2026
 
 **Process**
 - Dependency updates: notification-service, sftp-service, stela, upload-service, web-app
