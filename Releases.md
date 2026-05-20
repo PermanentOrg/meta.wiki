@@ -1,5 +1,21 @@
 # 2026
 
+## May 19, 2026
+
+**Bugfixes**
+- Archive profile image generation works again
+- The v2 (stela) API now supports a plural accounts resource as reflected in the docs
+- API docs now correctly reflect that the storage-adjustments resource is plural
+
+**New Features**
+- Improvements to the archive switcher UI
+- Add a POST /record/{id}/copies endpoint to the v2 API
+- Pending share objects in v2 API responses now include the related invite ID
+
+**Process**
+- Dependency updates in stela, web-app
+- Increase the size of one of the production Archivematica storage service volumes
+
 ## May 14, 2026
 
 **Process**
