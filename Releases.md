@@ -1,5 +1,16 @@
 # 2026
 
+## May 28, 2026
+
+**Bugfixes**
+- Ignore location displayName
+
+**Process**
+- Dependency updates for notification-service, stela, upload-service, and web-app
+
+**New Features**
+- Edit location through stela
+
 ## May 19, 2026
 
 **Bugfixes**
