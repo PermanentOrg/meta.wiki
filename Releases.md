@@ -1,5 +1,17 @@
 # 2026
 
+## June 4, 2026
+
+**Process**
+- Dependency updates in upload-service, notification-service, sftp-service, stela, web-app, back-end
+
+**New Features**
+- Add a v2 GET /accounts endpoint (currently admin access only)
+- Add asynchronous record copy handling to stela
+
+**Bugfixes**
+- Subfolders in the public gallery now open at the top of the folder rather than at whatever scroll position the parent folder was at
+
 ## May 28, 2026
 
 **Bugfixes**
