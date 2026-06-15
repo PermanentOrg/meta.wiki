@@ -13,7 +13,7 @@
 - Allow metadata files with a single MediaInfo track
 
 **New features**
-- elete old file conversion code - the big one, we're going to be using only Archivematica for file conversions starting with this deploy :tada: 
+- Delete old file conversion code - the big one, we're going to be using only Archivematica for file conversions starting with this deploy :tada: 
 - Remove "Permanent format" from the sidebar (to reduce confusion after the new conversion process goes live)
 - Allow download of filenames with non-Latin (e.g. Cyrillic) characters
 
