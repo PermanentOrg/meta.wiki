@@ -1,5 +1,22 @@
 # 2026
 
+## June 15, 2026
+
+**Process**
+- Update cookies with tighter host rules for ReplayWeb release
+- Update dependencies on sftp-service, stela, upload-service, and web-app
+- Return the Archivematica thumbnail from the legacy API
+
+**Bugfixes**
+- Pin the Amazon Packer plugin to fix our image builds
+- Enforce publish permission on upload to public folders
+- Allow metadata files with a single MediaInfo track
+
+**New features**
+- elete old file conversion code - the big one, we're going to be using only Archivematica for file conversions starting with this deploy :tada: 
+- Remove "Permanent format" from the sidebar (to reduce confusion after the new conversion process goes live)
+- Allow download of filenames with non-Latin (e.g. Cyrillic) characters
+
 ## June 4, 2026
 
 **Process**
