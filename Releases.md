@@ -1,5 +1,27 @@
 # 2026
 
+## June 23, 2026
+
+**Process**
+- Rename the record.originalfilecreationtime column to record.displaytime
+- Dependency updates in upload-service, sftp-service, web-app, back-end, stela
+- Pin major versions of @types/node in sftp-service
+- Remove legacy available storage update code (this is now handled by a lambda in stela)
+- Temporarily pin the stela API's node version to avoid the impacts of https://github.com/nodejs/node/issues/63989
+
+
+**New Features**
+- Include displayTime in record and folder objects returned by the PHP API
+- Add EDTF date dropdown and modal components to the web app
+- Items sorted by date now use displayTime if available, falling back to displayDT if not
+- v2 (stela) record and folder endpoints now support Level 2 EDTF time metadata
+
+
+**Bugfixes**
+- Stela endpoints now accept auth tokens from the SFTP service for all user-authenticated endpoints
+- Archivematica metadata processing no longer fails for files with a single MediaInfo track
+- Archivematica metadata processing no longer fails for files with a single IPTC Keyword
+
 ## June 15, 2026
 
 **Process**
