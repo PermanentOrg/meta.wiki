@@ -1,5 +1,9 @@
 # 2026
 
+## June 24, 2026
+**Bugfix**
+- Dates in the file list match the dates in the editing side panel
+
 ## June 23, 2026
 
 **Process**
