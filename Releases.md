@@ -1,5 +1,15 @@
 # 2026
 
+## July 9, 2026
+**Process**
+- Dependency updates for infrastructure, notification-service, roboterry, sftp-service, stela, upload-service, web-app
+- Send SFTP errors to the correct Sentry project
+- Update stela and Archivematica kubernetes clusters
+- Unpin node version on stela
+
+**New features**
+- Use ReplayWeb environments correctly - this clears the way for flipping the feature flag and allowing members to view their web archives on Permanent
+
 ## June 24, 2026
 **Bugfix**
 - Dates in the file list match the dates in the editing side panel
