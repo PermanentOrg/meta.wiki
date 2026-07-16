@@ -1,5 +1,17 @@
 # 2026
 
+## July 16, 2026
+**Process**
+- Add color palette variables in web-app (in service of a color palette update that is not yet release)
+- Several small inconsistencies in the stela API have been fixed
+- stela now uses vitest for its tests
+
+**Bugfixes**
+- Location updates work again
+- taskrunners and cron instances should now use their large data volumes for all temporary files
+- Failed image builds will no longer leave orphaned EC2 instances running
+- Items created via SFTP will now always get correctly constructed archiveNbrs
+
 ## July 9, 2026
 **Process**
 - Dependency updates for infrastructure, notification-service, roboterry, sftp-service, stela, upload-service, web-app
