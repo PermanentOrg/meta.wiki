@@ -1,5 +1,23 @@
 # 2026
 
+## July 23, 2026
+
+**Process**
+- Add pagination to list endpoints (API improvement)
+- Remove deprecated storageGift from ownership transfer
+- Remove IPTC metadata extraction from the old pipeline (moving this to Archivematica exclusively)
+- Use official design palette colors throughout web-app
+- Dependency updates for back-end, stela, web-app
+- Use Archivematica thumbnails in web-app
+- Show downtime banner in the app for next week's database upgrade
+
+**New features**
+- Add timezone to records and folders so the long timezone name shows up correctly for EDTF
+-Document new 2030 dashboard endpoints
+
+**Bugfixes**
+- Always show preview for share links to fix social card previews
+
 ## July 16, 2026
 **Process**
 - Add color palette variables in web-app (in service of a color palette update that is not yet release)
