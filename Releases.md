@@ -1,5 +1,25 @@
 # 2026
 
+## July 30/August 3, 2026
+
+**Process**
+- Switch to ESM modules in stela
+- Fix broken @stela/publisher-utils tests and configure CI to run them
+- Dependency updates in notification-service, web-app, stela, upload-service, roboterry, sftp-service, back-end
+- The account_archive createddt, updateddt, and accessrole columns are no longer nullable
+- Added database constraints to prevent a single account from claiming a promo code more than once (this was already enforced in code, but a database constraint is a stronger guarantee)
+
+
+**Bugfixes**
+- Subfolders in the public gallery now open at the top of the folder, rather than at the user's position in the parent folder
+- The public archive view now consistently surfaces items' displayDates (where it had previously used uploadDate in some places)
+
+**New Features**
+- Added a GET /accounts/me/marketing-tags endpoint in the v2 API
+- Added a POST /accounts/me/marketing-tags endpoint in the v2 API
+- Added a GET /accounts/me endpoint in the v2 API
+- Added a POST /accounts/me/promo-claim endpoint in the v2 API
+
 ## July 23, 2026
 
 **Process**
