@@ -1,5 +1,24 @@
 # 2026
 
+## August 13, 2026
+**Process**
+- Dependency updates for notification-service, roboterry, sftp-service, stela, upload-service, web-app
+- Create a new "archive_membership" entity type for events
+- Ignore major Typescript version updates so we can update manually
+- Optimize stela API tests
+- Remove redundant terraform "plan" steps in stela deploys
+
+**Bugfixes**
+- Skip fetching for shares workspace (since it has no folderid)
+
+**New features**
+- New PATCH archive-memberships endpoint in stela
+- New GET received shares endpoint in stela
+- Fix warning in stela docs
+- Remove replay-web feature flag (since it is now turned on in all environments)
+- New GET archives endpoint in stela
+- New DELETE archive-memberships endpoint in stela
+
 ## July 30/August 3, 2026
 
 **Process**
