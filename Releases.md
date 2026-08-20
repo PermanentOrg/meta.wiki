@@ -1,5 +1,19 @@
 # 2026
 
+## August 20, 2026
+**Process**
+- Hand files to Archivematica for processing more slowly (this is to prevent a backlog from building up in Archivematica rather than in our own queues, which makes it difficult to update Archivematica)
+- Added a NOT NULL constraint to access.accessrole
+
+**Bugfixes**
+- Updated profile pictures now refresh without a whole page refresh
+- Thumbnails now refresh automatically without a whole page refresh
+- The "Create Archive" checklist item is now correctly marked off for accounts that have created an archive
+
+**New Features**
+- Add a new location editing modal (not yet visible)
+- Permanent file format is no longer displayed in the right hand sidebar (this field was misleading)
+
 ## August 13, 2026
 **Process**
 - Dependency updates for notification-service, roboterry, sftp-service, stela, upload-service, web-app
