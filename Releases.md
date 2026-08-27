@@ -1,5 +1,13 @@
 # 2026
 
+## August 27, 2026
+**Process**
+- Temporarily deactivate Archivematica queue throttling for benchmarking purposes
+- Update web-app to accept the new shape of access roles in stela
+
+**New Features**
+- records and folders returned from the stela API now include the access role of the caller with respect to that object
+
 ## August 20, 2026
 **Process**
 - Hand files to Archivematica for processing more slowly (this is to prevent a backlog from building up in Archivematica rather than in our own queues, which makes it difficult to update Archivematica)
