@@ -1,5 +1,17 @@
 # 2026
 
+## September 2, 2026
+**Process**
+- Dependency updates in roboterry, stela, notification-service, back-end, upload-service, web-app, sftp-service
+- Pin eslint-config-love in all projects that use it
+
+**Bugfixes**
+- It is once again possible to disable mobile MFA
+
+**New Features**
+- Add a new modal for adding/editing locations on a record or folder (not yet visible in the UI)
+- v2 record and folder endpoints now include pending shares in the record.shares and folder.shares fields if the caller is a Manager or Owner of that item
+
 ## August 27, 2026
 **Process**
 - Temporarily deactivate Archivematica queue throttling for benchmarking purposes
