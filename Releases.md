@@ -4,6 +4,7 @@
 **Process**
 - Dependency updates in roboterry, stela, notification-service, back-end, upload-service, web-app, sftp-service
 - Pin eslint-config-love in all projects that use it
+- Archivematica now uses EFS for shared volumes accessed by MCP clients in order to allow horizontal scaling
 
 **Bugfixes**
 - It is once again possible to disable mobile MFA
