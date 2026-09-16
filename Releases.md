@@ -1,5 +1,20 @@
 # 2026
 
+## September 16, 2026
+**Process**
+- Dependency upgrades in web-app, sftp, notification-service
+- Extract new location sidebar and modal frame components in web-app
+- Set location modal width using CSS
+- Add distinct IDs to icon text components in web-app
+
+**New Features**
+- The stela API's GET /archives/{id}/payer-account-storage endpoint is now documented
+- The web-app now validates EDTF date and time inputs (this is part of a larger feature which remains behind a feature flag)
+
+**Bugfixes**
+- Intermittent stela authentication failures are fixed
+- stela authentication middleware can no longer erroneously call next() twice
+
 ## September 10, 2026
 **Process**
 - Dependency updates for notification-service, sftp-service, stela, upload-service, web-app
