@@ -1,5 +1,19 @@
 # 2026
 
+## September 24, 2026
+**Process**
+- Remove QA instructions bot
+- Update dependencies for web-app
+- Migration: replace navigateMin and navigateLean with getWithChildren
+- Stop certain caching on Archivematica ("lookupcache=none")
+- Soften focus on form controls (e.g. text inputs)
+
+**New features**
+- EDTF date and time validation (behind a feature flag)
+- EDTF date record viewer (behind a feature flag)
+- Add coordinate modal UX (behind a feature flag)
+- Add thumbnail and access copy status fields to records (stela only; web-app update in progress)
+
 ## September 16, 2026
 **Process**
 - Dependency upgrades in web-app, sftp, notification-service
