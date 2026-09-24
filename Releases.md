@@ -5,7 +5,6 @@
 - Remove QA instructions bot
 - Update dependencies for web-app
 - Migration: replace navigateMin and navigateLean with getWithChildren
-- Stop certain caching on Archivematica ("lookupcache=none")
 - Soften focus on form controls (e.g. text inputs)
 
 **New features**
