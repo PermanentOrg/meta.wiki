@@ -1,5 +1,15 @@
 # 2026
 
+## October 8, 2026
+**Process**
+- Enforce patch coverage minimum in web-app, sftp-service
+- Dependency updates in web-app, notification-service, upload-service, sftp-service
+- Vitest updates are now grouped in sftp-service
+- Added a banner to the web app to warn users of scheduled downtime on October 15th
+
+**Bugfixes**
+- back-end no longer uses lastInsertId to determine the ID of a newly inserted object (this caused failures when insertions activated triggers that led to further insertions)
+
 ## September 24, 2026
 **Process**
 - Remove QA instructions bot
