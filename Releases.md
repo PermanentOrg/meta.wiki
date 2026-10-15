@@ -1,5 +1,30 @@
 # 2026
 
+## October 15, 2026
+**Process**
+- Update terraform iam-role-for-service-accounts module
+- Upgrade dependencies for notification-service, upload-service, web-app
+- Install Node from the correct source (needs image build)
+- Remove unused apache config files
+- Update local certificate
+- Use no-reply for automated emails
+- Add scss linting
+- Update back-end, notification-service, roboterry, sftp-service, stela, upload-service to Node 26
+- Migrate filesystem to load folders and records from stela (!)
+- Upgrade stela to Typescript 6
+- Enforce patch coverage threshold in stela
+- Stela pagination: add a tiebreaker to folder/{id}/children sorting so the results come in a predictable order
+- Stela access status: support pre-Archivematica records
+- Stela pagination: fix rounding error in totalPages returned
+- Add POST archives endpoint to stela
+
+**Bugfixes**
+- Stop autofilling description in web-app with the wrong information
+
+**New Features**
+- Add a request_reprocess event type and trigger Archivematica processing from those events (nothing calls this yet)
+- Add a custom redirect to the "Early Ford v8" archive
+
 ## October 8, 2026
 **Process**
 - Enforce patch coverage minimum in web-app, sftp-service
