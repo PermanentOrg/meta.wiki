@@ -1,5 +1,15 @@
 # 2026
 
+## October 21, 2026
+**Process**
+- Use getWithChildren to refresh the current folder on web (migration to stela)
+- Add foreign key to account on account_allocation table
+- Dependency updates for notification-service and sftp-service
+
+**New features**
+- Show warning for non-US/Canada phone numbers
+- Only warn about phone number verification when a phone number has been entered
+
 ## October 15, 2026
 **Process**
 - Update terraform iam-role-for-service-accounts module
