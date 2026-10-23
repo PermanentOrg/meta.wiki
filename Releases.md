@@ -1,5 +1,16 @@
 # 2026
 
+## October 22, 2026
+**Process**
+- Dependency updates in stela, web-app, sftp-service, archivematica
+- Upgrade to Node 26 on our back-end instances
+- Add a foreign key constraint to account_allocation.toaccountid
+- Add more scss linting to web-app
+- Change where request metadata is stored in request objects in stela
+
+**New Features**
+- EDTF date editors in the web-app now have a timezone dropdown
+
 ## October 21, 2026
 **Process**
 - Use getWithChildren to refresh the current folder on web (migration to stela)
