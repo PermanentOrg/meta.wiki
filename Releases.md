@@ -1,5 +1,20 @@
 # 2026
 
+## October 27, 2026
+**Process**
+- Image builds now clean up old machine images and their snapshots, keeping the three newest per machine
+- Limit event_send retries to 3 per event (new `send_attempts` column)
+- Add more scss linting to web-app
+- Dependency updates in web-app
+
+**New Features**
+- Sorting the file list by Name, Type or Date saves right away, with no Save button; the sort arrows stay correct when switching folders
+- File list dates now display in EDTF format
+
+**Bug Fixes**
+- Videos no longer display "This video is processing" after they finish processing
+- Previews show the file's real content when a record has an empty placeholder original alongside the real one
+
 ## October 22, 2026
 **Process**
 - Dependency updates in stela, web-app, sftp-service, archivematica
