@@ -1,4 +1,20 @@
 # 2026
+## November 5, 2026
+**Process**
+- PRs now fail CI if any commit lacks a Jira key (all main-deploy repos and stela)
+- Dependabot auto-merges now go through an app, so builds run after them
+- Upgrade web-app to Node 26
+- Add more scss linting to web-app; remove unused browserslist config
+- Dependency updates in web-app, back-end, upload-service, notification-service, sftp-service and stela
+
+**New Features**
+- Archive managers can now share items and create share links, not just owners
+- In the file viewer, files that are still processing, failed to process, or can't be previewed now show a placeholder explaining why,
+with help links, instead of an empty preview
+
+**Bug Fixes**
+- Editing the details of a public record no longer makes it stop loading from its direct link (its public date was being dropped on save)
+- Downloaded files are named with the file's download name instead of its file ID
 
 ## October 27, 2026
 **Process**
