@@ -1,4 +1,21 @@
 # 2026
+## November 12, 2026
+**Process**
+- Add more scss linting to web-app; remove redundant vendor-prefixed and deprecated CSS
+- Dependency updates in web-app
+
+**New Features**
+- Dates in the file list and sidebar show their time zone (behind the `edtf-date` flag, not yet visible to members)
+- New thumbnail generator lambda in stela, for faster thumbnails without idle PHP workers; follow-up work to publish events faster is needed before thumbnail generation is truly fast
+- Download options are labelled by file format ("Original", "Access copy"), and match between the toolbar and the download button; the sidebar names the original's file type instead of "unknown"
+
+**Bug Fixes**
+- Members whose account email is capitalized differently from their login email can log in and load folders again
+- Copying a record gives the copy its own location, so editing one no longer changes the other; editing a location shared by several records no longer changes the rest
+- Individual location fields can now be cleared
+- The share dialog scrolls when it's taller than the window
+- The loading spinner's two arcs are the right size again
+
 ## November 5, 2026
 **Process**
 - PRs now fail CI if any commit lacks a Jira key (all main-deploy repos and stela)
