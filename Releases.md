@@ -1,4 +1,22 @@
 # 2026
+
+## November 19, 2026
+**Process**
+- Rebuilt server images to pick up the PHP 8.3.37 security release
+- S3 lifecycle rules on the dev and staging buckets: incomplete multipart uploads are aborted after 7 days and stale delete markers are removed; dev also expires old file versions after 1 day
+- Stela sends events as soon as they're saved instead of waiting for the once-a-minute cron, which completes the faster-thumbnails work started on November 12
+- Admin endpoint in stela to move older files to paths Archivematica can process, so they can be reprocessed
+- web-app uses one shared check for folder types across the old and new back ends
+- Add more scss linting to web-app
+- Dependency updates in web-app, stela and notification-service
+
+**New Features**
+- Files that don't have a thumbnail yet show a file-type tile (image, video, audio, document, zip or generic file) in the file list instead of a blank square, and switch to the thumbnail when it's ready
+ - In list view, a file whose viewable copy is still being made shows "Stored • Processing..." under its name, or "Couldn't convert" if it failed; the status updates without a refresh
+
+**Bug Fixes**
+- Requests with an expired or invalid login token now get an "unauthorized" response instead of being treated as logged out
+
 ## November 12, 2026
 **Process**
 - Add more scss linting to web-app; remove redundant vendor-prefixed and deprecated CSS
