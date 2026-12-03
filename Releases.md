@@ -1,5 +1,21 @@
 # 2026
 
+## December 3, 2026
+**Process**
+- S3 lifecycle rules on the production buckets: old file versions expire after 30 days, incomplete multipart uploads are aborted after 7 days and stale delete markers are removed
+- Stela API documentation corrections on permission enforcement
+- Dependency updates in web-app, upload-service, notification-service, sftp-service and stela
+
+**New Features**
+- The download menu shows each format with its icon and file extension, says when more formats are still processing, and opens over the sidebar instead of pushing it down
+- Approximate and uncertain dates show as "c. 1985" and "1985 ?" in the file list (behind the `edtf-date` flag, not yet visible to members)
+- Items that only have the older date field now show it in the file list, public archive list and date editors; the clear-date buttons are hidden for now (behind the `edtf-date` flag, not yet visible to members)
+
+**Bug Fixes**
+- Copying a record into, uploading to, or creating a folder in another archive's Public folder now makes that archive public; before, its public pages went to an error page. Removing its last public item updates it too, and records copied within another archive get that archive's numbering
+- Folder and record locations can be removed
+- Saving a date or timezone no longer gives records and folders an empty location
+
 ## November 19, 2026
 **Process**
 - Rebuilt server images to pick up the PHP 8.3.37 security release
