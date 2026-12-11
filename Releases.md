@@ -1,5 +1,12 @@
 # 2026
 
+## December 8, 2026
+**Process**
+- Stela's Kubernetes clusters updated to 1.35
+- The older back-end endpoints (record/update, folder/update, folder/post) keep `displayTime` in step with `displayDt`, so date edits from older app versions carry over once `displayTime` goes live
+- Records from the v2 API include `processingRetryAttempts`, groundwork for retrying processing in the web app
+- Dependency updates in back-end and web-app
+
 ## December 3, 2026
 **Process**
 - S3 lifecycle rules on the production buckets: old file versions expire after 30 days, incomplete multipart uploads are aborted after 7 days and stale delete markers are removed
