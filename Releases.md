@@ -1,5 +1,25 @@
 # 2026
 
+## December 16, 2026
+**Process**
+  - Original files are written to S3 once instead of twice; the content type is now set when the record is registered. The second write could change a large file's ETag mid-download and make Archivematica fail to fetch it
+  - Location precision accepts combined values (for example approximate and uncertain) in back-end and stela
+  - Stela records include `supportedFileType` and `thumbnailUrls.supported`, so clients can tell whether a file should get an access copy and thumbnail
+  - Stela sets a record's `thumbStatus` to ok when it attaches the thumbnail, so clients that read that field know the thumbnail is ready
+  - The archive table has `thumbnail256` and `thumbnail256cloudpath` columns, ahead of retiring legacy thumbnail generation
+  - web-app loads the archive root through stela (`getWithChildren`); the old `getRoot` call is gone
+  - Stela lambda images rebuilt
+  - Dependency updates in stela and notification-service
+
+**New Features**
+  - Dates with no timezone show "UTC" instead of a blank zone in the file list, sidebar and full-screen editor (behind the `edtf-date` flag, not yet visible to members)
+  - Saved coordinates display in decimal degrees with N/S/E/W (not yet visible to members: the new location sidebar hasn't shipped)
+
+**Bug Fixes**
+  - Dates edited through the older API are saved in the item's timezone, falling back to Central Time with daylight saving instead of UTC
+  - Reloading a record opened from an unlisted share link keeps it open instead of saying the file can't be found (behind the `unlisted-share` flag)
+  - The web app stops checking every 3 seconds for thumbnails that stela reports as failed
+
 ## December 8, 2026
 **Process**
 - Stela's Kubernetes clusters updated to 1.35
