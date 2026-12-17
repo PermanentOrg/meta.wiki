@@ -1,5 +1,13 @@
 # 2026
 
+## December 17, 2026
+**Process**
+- Bump vite, @angular-devkit/build-angular and @angular/build
+
+ **New Features**
+- Site banner announcing the change to how dates work, linking to "Dates: what's changing" (behind the `edtf-date` flag; shows through Jan
+  31)
+
 ## December 16, 2026
 **Process**
   - Original files are written to S3 once instead of twice; the content type is now set when the record is registered. The second write could change a large file's ETag mid-download and make Archivematica fail to fetch it
